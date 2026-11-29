@@ -1,6 +1,6 @@
 # Catalogue
 
-234 apps, generated automatically. Do not edit.
+236 apps, generated automatically. Do not edit.
 
 ## Sources (priority order)
 
@@ -12,8 +12,8 @@
 | [bboi34-recomp-decomp](https://codeberg.org/BBoi34/Obtainium-Recomp-Decomp/raw/branch/main/README.md) | deeplink-page | 25 |
 | [joeys-obtainium](https://github.com/JoeysRetroHandhelds/joeys-obtainium) | github-release-asset | 3 |
 | extra-repos | repos | 4 |
-| [dual-screen-catalogue](https://github.com/codm2000/Dual-Screen-Games) | link-page | 47 |
-| [gaft](https://andreyvelsk.github.io/GAFT/_payload.json) | link-page | 70 |
+| [dual-screen-catalogue](https://github.com/codm2000/Dual-Screen-Games) | link-page | 55 |
+| [gaft](https://andreyvelsk.github.io/GAFT/_payload.json) | link-page | 64 |
 
 ## Companion Apps (13)
 
@@ -113,7 +113,7 @@
 | [Pegasus](https://github.com/mmatyas/pegasus-frontend) | Cross-platform graphical game launcher | rjny |
 | [RetroHrai](https://github.com/retrohrai/Releases) | Retro game launcher | rjny |
 
-## GAFT (70)
+## GAFT (64)
 
 | App | Description | Source |
 |---|---|---|
@@ -132,22 +132,17 @@
 | [diablo3-port](https://github.com/Desm0nt/diablo3-port) | Diablo III (Switch) native ARM64 port to Android: HLE nn::, NVN to Vulkan (derived from d2r-mobile, MIT) | gaft |
 | [dolphin-lnk](https://github.com/EmuLnk/dolphin-lnk) | Dolphin is a GameCube / Wii emulator, allowing you to play games for these two platforms on PC with improvements. | gaft |
 | [drillpod](https://github.com/AliasGprime/drillpod) | Unofficial Android launcher for Motherload (XGen Studios, 2004): play your own copy with gamepad, touch controls and an AYN Thor second-screen dashboard. Ships no game files. | gaft |
-| [ds2-sotfs-recomp](https://github.com/Lazaer-YZY/ds2-sotfs-recomp) | Static recompilation of Dark Souls II: Scholar of the First Sin (Xbox 360) for Android arm64 | gaft |
 | [DualScreen-Launcher](https://github.com/JoeCorrell/DualScreen-Launcher) | Official DualScreen Launcher APK downloads only. Source is maintained privately. | gaft |
 | [Eden-DS](https://github.com/JoeCorrell/Eden-DS) |  | gaft |
 | [eden-duo](https://github.com/igawa6/eden-duo) |  | gaft |
-| [ff8-recomp-android](https://github.com/bhuiyah/ff8-recomp-android) | FINAL FANTASY VIII (2013 or Remastered) recompiled to native ARM64 Android, built on your device from your own copy | gaft |
 | [ffxii-thor-companion](https://github.com/Cybranfox/ffxii-thor-companion) | Live second-screen companion for FFXII The Zodiac Age on the AYN Thor (GameNative) | gaft |
-| [FightNight3OGX](https://github.com/Oxide-Shift/FightNight3OGX) | Play Fight Night Round 3 from your own original Xbox disc image on ARM64 Android, with a touchscreen corner on dual-screen handhelds. | gaft |
 | [flycast](https://github.com/ItsRetroPup/flycast) | Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator | gaft |
-| [FTLDS](https://github.com/mrmushrooms11/FTLDS) | A Dual-Screen Port of Faster Than Light for Android Devices | gaft |
 | [game-twin](https://github.com/alpha-minus/game-twin) |  | gaft |
 | [Gameplay](https://github.com/intercontinentalmassacre/Gameplay) | Play your PC games on Android | gaft |
 | [gba-duo](https://github.com/khumam/gba-duo) | GBADuo is a Game Boy Advance, Game Boy Color and Game Boy player for dual-screen Android handhelds. | gaft |
 | [generals-zero-hour-ayn-thor](https://github.com/ROM-HackZ/generals-zero-hour-ayn-thor) | Thor RTS: a native Android port for playing Generals: Zero Hour on the AYN Thor, with controller support and a two-screen command deck. | gaft |
 | [GZSelaco-android](https://github.com/danillogical/GZSelaco-android) | Unofficial Android and macOS port of Selaco | gaft |
 | [Jesty-Thor-Fix](https://github.com/JestyLabs/Jesty-Thor-Fix) | True hardware-level bottom display off, wake repair, and live CPU/display telemetry for the AYN Thor. | gaft |
-| [KnightOfLodisRecomp](https://github.com/lucdubois/KnightOfLodisRecomp) | A recomp project for Tactics Ogre: The Knight of Lodis, enhanced with modern features. | gaft |
 | [Legacy-of-Goku-II-Android](https://github.com/erpiopio/Legacy-of-Goku-II-Android) | Native Android port of Dragon Ball Z: The Legacy of Goku II with widescreen support and dual-screen interface for AYN Thor. | gaft |
 | [melonDS-lnk](https://github.com/EmuLnk/melonDS-lnk) | Android port of melonDS | gaft |
 | [MHP3ThorCompanion](https://github.com/waillio-pers/MHP3ThorCompanion) | Companion app for Monster Hunter Portable 3rd for Android. Designed with Ayn Thor in mind at first, with adaptations for phones at second. | gaft |
@@ -162,7 +157,6 @@
 | [retro-ds](https://github.com/iosue-iulianus/retro-ds) | Your favourite classics, with the second screen they never had: Super Nintendo and PlayStation games on dual-screen Android handhelds (built for the Retroid Pocket Duo). Not a Nintendo DS emulator. | gaft |
 | [retroarch-lnk](https://github.com/EmuLnk/retroarch-lnk) | Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3. | gaft |
 | [Shipwright-Android-Dual-Screen-Bleeding-Edge](https://github.com/Dizax-git/Shipwright-Android-Dual-Screen-Bleeding-Edge) | Ship of Harkinian for the AYN Thor with a rando tracker on the bottom screen | gaft |
-| [ShulkDS](https://github.com/NaiSenshin/ShulkDS) | A dual-screen Minecraft Java client for Android handhelds like the Retroid Pocket Duo and AYN Thor. | gaft |
 | [SkyrimSE-DualScreen](https://github.com/Plus-Cloud/SkyrimSE-DualScreen) | Skyrim Special Edition on the AYN Thor, as one app: play your own Steam copy on the top screen, with a live dual-screen companion on the bottom. Map, compass, quests, inventory, magic and quick slots, plus an in-app Nexus mod manager. Built on GameNative. | gaft |
 | [SquareDS](https://github.com/srBenjamin1/SquareDS) | Unofficial Square fork for dual-screen Android devices, tested on the AYN Thor. YouTube Music / Spotify Premium client featuring a Liquid Glass UI, audio effects, Spotify Connect, listening history, 8 languages, and a Rust core powered by librespot. | gaft |
 | [Strip-Boy](https://github.com/KuriGohan-Kamehameha/Strip-Boy) | Surgical IL patcher that turns Bethesda's Fallout 4 Pip-Boy Android companion app into a one-tap, telemetry-free, loopback-only companion for same-device handheld setups (e.g. AYN Thor + GameNative). | gaft |
@@ -188,7 +182,7 @@
 | [ZeldaWWHDRecompAndroid](https://github.com/GreenNaugahyde/ZeldaWWHDRecompAndroid) | TLoZ:TWW HD Recomp | gaft |
 | [ZeldaWWHDRecompAndroid---ENHANCED](https://github.com/SSunnKing/ZeldaWWHDRecompAndroid---ENHANCED) | Wind Waker HD recompiled for Android (native ARM + Vulkan, no emulator), enhanced: native widescreen, fixed shadows, pinch-to-zoom camera, phone-made touch controls with in-game icons, 60 fps interpolation and performance work. Bring your own game dump. | gaft |
 
-## Games (38)
+## Games (46)
 
 | App | Description | Source |
 |---|---|---|
@@ -203,16 +197,23 @@
 | [Donkey-Kong-64-Recompiled-Android-DS](https://github.com/Bownz/Donkey-Kong-64-Recompiled-Android-DS) | Unofficial Android port of Donkey Kong 64: Recompiled, with dual-screen support for the AYN Thor, touch controls, gyro, controller presets and mods. Bring your own DK64 ROM. | dual-screen-catalogue |
 | [Dragon-Age-Origins-Recomp-Android-Duo](https://github.com/mabencs/Dragon-Age-Origins-Recomp-Android-Duo) | Dragon Age: Origins (Xbox 360) on Android, for the AYN Thor - built on DAORecomp, bring your own discs | dual-screen-catalogue |
 | [DS-Forever](https://github.com/Jreese702/DS-Forever) | DS Forever: a two-screen, controller-first companion for WoW Forever on the AYN Thor | dual-screen-catalogue |
+| [ds2-sotfs-recomp](https://github.com/Lazaer-YZY/ds2-sotfs-recomp) | Static recompilation of Dark Souls II: Scholar of the First Sin (Xbox 360) for Android arm64 | dual-screen-catalogue |
 | [dualsouls](https://github.com/igawa6/dualsouls) |  | dual-screen-catalogue |
 | [DW3-DS-Android](https://github.com/rsigristc/DW3-DS-Android) | Open-source Android dual-screen companion for Digimon World 2003 (SLES-03936) and Flawe's Mod 2.0. No ROM or BIOS included. | dual-screen-catalogue |
 | [Fallout2Ce-Dualscreen-Android](https://github.com/sirbilliams/Fallout2Ce-Dualscreen-Android) | Fallout 2 CE for Android / AYN Thor. v2.0: full touch UI, bottom-screen companion (live map, Pip-Boy 2000 theme), mouse and controller controls with button remapping. Bring your own game. | dual-screen-catalogue |
 | [ff13-lr-recomp](https://github.com/Lazaer-YZY/ff13-lr-recomp) | Static recompilation of Lightning Returns: Final Fantasy XIII (Xbox 360) for Android arm64 | dual-screen-catalogue |
 | [ff7-recomp-android](https://github.com/bhuiyah/ff7-recomp-android) | FINAL FANTASY VII (PC) statically recompiled to native ARM64 Android, with an FFNx renderer and a 7th Heaven-style mod launcher. No game files included. | dual-screen-catalogue |
+| [ff8-recomp-android](https://github.com/bhuiyah/ff8-recomp-android) | FINAL FANTASY VIII (2013 or Remastered) recompiled to native ARM64 Android, built on your device from your own copy | dual-screen-catalogue |
 | [ff9-recomp-android](https://github.com/bhuiyah/ff9-recomp-android) | FINAL FANTASY IX (Steam) with Memoria and Moguri Mod, running natively on Android. No game files included. | dual-screen-catalogue |
+| [FightNight3OGX](https://github.com/Oxide-Shift/FightNight3OGX) | Play Fight Night Round 3 from your own original Xbox disc image on ARM64 Android, with a touchscreen corner on dual-screen handhelds. | dual-screen-catalogue |
+| [FTLDS](https://github.com/mrmushrooms11/FTLDS) | A Dual-Screen Port of Faster Than Light for Android Devices | dual-screen-catalogue |
 | [GrandTheftCompanion](https://github.com/BrianJr03/GrandTheftCompanion) | AYN Thor bottom-screen companion for GTA IV and V. Communicates with a C++ ASI plugin over localhost TCP. | dual-screen-catalogue |
 | [HuntersRecomp](https://github.com/aabrole/HuntersRecomp) | Metroid Prime Hunters recomp for the AYN Thor: native dual-screen Android port with twin-stick Prime controls and HD GLES rendering | dual-screen-catalogue |
+| [KnightOfLodisRecomp](https://github.com/lucdubois/KnightOfLodisRecomp) | A recomp project for Tactics Ogre: The Knight of Lodis, enhanced with modern features. | dual-screen-catalogue |
 | [OpenFusion-Pocket](https://github.com/rsigristc/OpenFusion-Pocket) | Native Android FusionFall client rebuilt in Unity 2022.3 LTS. Unofficial community preservation project developed with substantial AI assistance. | dual-screen-catalogue |
+| [oracles-decomp](https://github.com/kirby-letsgo/oracles-decomp) | Native app for the GBC zelda oracle games | dual-screen-catalogue |
 | [paper-cut](https://github.com/LLCOOLT/paper-cut) | Paper Cut brings a paper adventure to PC and mobile platforms with a variety of fixes and improvements (AI-assisted) | dual-screen-catalogue |
+| [peanuts-native](https://github.com/elliott-groves/peanuts-native) |  | dual-screen-catalogue |
 | [pokeemerald-dualscreen](https://github.com/Goldoire/pokeemerald-dualscreen) | Pokemon Emerald ported to multiple platforms | dual-screen-catalogue |
 | [pt-pc](https://github.com/StoneColdOS/pt-pc) | Native PC port of P.T. (runs from your own PS4 game files) | dual-screen-catalogue |
 | [rerac-Android-APK-and-Ayn-Thor-Dual-Screen-Mod-Beta-](https://github.com/HighDrexler/rerac-Android-APK-and-Ayn-Thor-Dual-Screen-Mod-Beta-) | ReRAC: The Ratchet & Clank Rewrite fork for android/.apk and an built in dual screen (only ayn thor tested) mod | dual-screen-catalogue |
@@ -220,6 +221,7 @@
 | [SA-Companion](https://github.com/Gamersmood/SA-Companion) | A PDA companion app for GTA San Andreas (Android, 32-bit). The game runs on one screen, and the app on the other shows live position, health, money, a real SA map and radar, gang turfs, stats, weapon wheel, car radio control and waypoints you send into the game. Built with Kotlin and Jetpack Compose, powered by a CLEO script and an AML plugin. | dual-screen-catalogue |
 | [SephiriaCompanion](https://github.com/SibiryakovSA/SephiriaCompanion) | A second-screen companion for Sephiria, built and tested on AYN Thor. English and Russian interface. | dual-screen-catalogue |
 | [showdown-ds](https://github.com/castdrian/showdown-ds) | Dual Screen Pokémon Showdown! client | dual-screen-catalogue |
+| [ShulkDS](https://github.com/NaiSenshin/ShulkDS) | A dual-screen Minecraft Java client for Android handhelds like the Retroid Pocket Duo and AYN Thor. | dual-screen-catalogue |
 | [SilksongAndroid](https://github.com/jakobkhansen/SilksongAndroid) | Hollow Knight: Silksong Dual-Screen Android port (+Steam integration) | dual-screen-catalogue |
 | [SkyrimWebMonitor](https://github.com/andreyvelsk/SkyrimWebMonitor) | Skyrim companion app. Working with WS game server | dual-screen-catalogue |
 | [terraria-dualscreen-companion](https://github.com/Skifchara/terraria-dualscreen-companion) | Second-screen companion for Terraria on dual-screen Android devices (AYN Thor): live inventory, crafting, map and more on the bottom screen. Works through TL Pro. Contributions welcome. | dual-screen-catalogue |
