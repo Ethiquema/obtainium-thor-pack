@@ -1,19 +1,19 @@
 # Catalogue
 
-243 apps, generated automatically. Do not edit.
+253 apps, generated automatically. Do not edit.
 
 ## Sources (priority order)
 
 | Source | Type | Apps provided |
 |---|---|---|
-| [rjny](https://github.com/RJNY/Obtainium-Emulation-Pack) | github-release-asset | 68 |
+| [rjny](https://github.com/RJNY/Obtainium-Emulation-Pack) | github-release-asset | 79 |
 | [stopthink-dual-screen](https://github.com/stopthink/Obtainium-Emulation-Pack-Plus) | github-file | 17 |
 | [stopthink-standard](https://github.com/stopthink/Obtainium-Emulation-Pack-Plus) | github-file | 0 |
 | [bboi34-recomp-decomp](https://codeberg.org/BBoi34/Obtainium-Recomp-Decomp/raw/branch/main/README.md) | deeplink-page | 25 |
 | [joeys-obtainium](https://github.com/JoeysRetroHandhelds/joeys-obtainium) | github-release-asset | 3 |
 | extra-repos | repos | 4 |
 | [dual-screen-catalogue](https://github.com/codm2000/Dual-Screen-Games) | link-page | 59 |
-| [gaft](https://andreyvelsk.github.io/GAFT/_payload.json) | link-page | 67 |
+| [gaft](https://andreyvelsk.github.io/GAFT/_payload.json) | link-page | 66 |
 
 ## Companion Apps (13)
 
@@ -65,7 +65,7 @@
 |---|---|---|
 | [Elder Scrolls 3 Morrowind (OpenMW-DS)](https://github.com/Josh-Daniels/OpenMW-DS) |  | bboi34-recomp-decomp |
 
-## Emulator (29)
+## Emulator (32)
 
 | App | Description | Source |
 |---|---|---|
@@ -76,13 +76,16 @@
 | [Azahar](https://github.com/azahar-emu/azahar) | Nintendo 3DS emulator | rjny |
 | [Cemu (DS)](https://github.com/sapphirerhodonite/cemu) | Wii U emulator (dual-screen fork) | rjny |
 | [Citra](https://github.com/weihuoya/citra) | Nintendo 3DS emulator (MMJ fork) | rjny |
-| [Citron Neo](https://github.com/citron-neo/emulator) | Nintendo Switch emulator | rjny |
+| [Citron Neo](https://git.mythrax-rs.org/Citron-NEO/emulator) | Nintendo Switch emulator | rjny |
 | [Dolphin Emulator](https://dolphin-emu.org/download/?ref=btn) | GameCube and Wii emulator | rjny |
 | [DuckStation](https://duckstation-mirror.rmacias.workers.dev) | PlayStation 1 emulator | rjny |
 | [Eden](https://stable.eden-emu.dev/latest/release.json) | Nintendo Switch emulator | rjny |
+| [Eden Duo](https://github.com/igawa6/eden-duo) | Nintendo Switch emulator (dual-screen fork) | rjny |
 | [Flycast](https://github.com/flyinghead/flycast) | Dreamcast, NAOMI, and Atomiswave emulator | rjny |
 | [Gopher64](https://github.com/gopher64/gopher64) | Nintendo 64 emulator | rjny |
 | [Hakux](https://github.com/rfandango/hakuX) | Original Xbox emulator (Adreno fork) | rjny |
+| [Kirikiroid2-debloated](https://github.com/enaix/Kirikiroid2-debloated) | KiriKiri visual novel engine player (debloated Yuri build) | rjny |
+| [Lemon](https://github.com/Ghael-V/Lemon-Project) | Nintendo Switch emulator for Adreno GPUs | rjny |
 | [MelonDS](https://github.com/rafaelvcaetano/melonDS-android) | Nintendo DS emulator | rjny |
 | [NetherSX2](https://github.com/Trixarian/NetherSX2-patch) | PlayStation 2 emulator (AetherSX2 patch) | rjny |
 | [NetherSX2-Turnip](https://github.com/nckstwrt/NetherSX2-Turnip) | PlayStation 2 emulator (Turnip driver build) | rjny |
@@ -99,7 +102,7 @@
 | [Xemu Android](https://github.com/izzy2lost/xemu) | Original Xbox emulator | rjny |
 | [Xendroid](https://github.com/rfandango/XenDroid) | Xbox 360 emulator | rjny |
 
-## Frontend (9)
+## Frontend (13)
 
 | App | Description | Source |
 |---|---|---|
@@ -111,9 +114,13 @@
 | [iiSU](https://github.com/iisu-network/iiSU) | Visuals-first emulation frontend | rjny |
 | [NeoStation](https://github.com/misobadev/neostation-frontend) | Multi-platform emulation frontend | rjny |
 | [Pegasus](https://github.com/mmatyas/pegasus-frontend) | Cross-platform graphical game launcher | rjny |
+| [Quiver Launcher](https://github.com/tgeorgiadis/quiver-launcher) |  | rjny |
 | [RetroHrai](https://github.com/retrohrai/Releases) | Retro game launcher | rjny |
+| [SLOT.](https://github.com/Baggio94/slot-for-android) | Handheld launcher with bundled RetroArch cores | rjny |
+| [Wave Launcher](https://github.com/WaveLauncher/WaveLauncher) | XMB-style frontend for games, media and trophies | rjny |
+| [ZNeko Launcher](https://github.com/zneko-org/zneko-launcher) | Game launcher frontend | rjny |
 
-## GAFT (67)
+## GAFT (66)
 
 | App | Description | Source |
 |---|---|---|
@@ -134,10 +141,8 @@
 | [drillpod](https://github.com/AliasGprime/drillpod) | Unofficial Android launcher for Motherload (XGen Studios, 2004): play your own copy with gamepad, touch controls and an AYN Thor second-screen dashboard. Ships no game files. | gaft |
 | [DualScreen-Launcher](https://github.com/JoeCorrell/DualScreen-Launcher) | Official DualScreen Launcher APK downloads only. Source is maintained privately. | gaft |
 | [Eden-DS](https://github.com/JoeCorrell/Eden-DS) |  | gaft |
-| [eden-duo](https://github.com/igawa6/eden-duo) |  | gaft |
 | [ffxii-thor-companion](https://github.com/Cybranfox/ffxii-thor-companion) | Live second-screen companion for FFXII The Zodiac Age on the AYN Thor (GameNative) | gaft |
 | [flycast](https://github.com/ItsRetroPup/flycast) | Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator | gaft |
-| [game-twin](https://github.com/alpha-minus/game-twin) |  | gaft |
 | [Gameplay](https://github.com/intercontinentalmassacre/Gameplay) | Play your PC games on Android | gaft |
 | [gba-duo](https://github.com/khumam/gba-duo) | GBADuo is a Game Boy Advance, Game Boy Color and Game Boy player for dual-screen Android handhelds. | gaft |
 | [generals-zero-hour-ayn-thor](https://github.com/ROM-HackZ/generals-zero-hour-ayn-thor) | Thor RTS: a native Android port for playing Generals: Zero Hour on the AYN Thor, with controller support and a two-screen command deck. | gaft |
@@ -148,6 +153,7 @@
 | [melonDS-lnk](https://github.com/EmuLnk/melonDS-lnk) | Android port of melonDS | gaft |
 | [MHP3ThorCompanion](https://github.com/waillio-pers/MHP3ThorCompanion) | Companion app for Monster Hunter Portable 3rd for Android. Designed with Ayn Thor in mind at first, with adaptations for phones at second. | gaft |
 | [MultiShot](https://github.com/mkaflowski/MultiShot) | Android app for screenshots that handles multiple screens, | gaft |
+| [OmoriDS](https://github.com/Plus-Cloud/OmoriDS) | OMORI running natively on Android, made for the AYN Thor's two screens: the game on top, a live menu with stats, map, skills and bag on the bottom. Bring your own copy or download it with Steam. Steam sign-in is optional and syncs achievements. Fan-made, not affiliated with OMOCAT. | gaft |
 | [PadPort](https://github.com/mkaflowski/PadPort) | Play RPG Maker games on Android with gamepad support, touch controls, and game-specific dual-screen features. | gaft |
 | [PokeEmeraldThorCompanion](https://github.com/pazukishin/PokeEmeraldThorCompanion) | Small app to show info on the bottom screen while playing Pokémon Emerald. | gaft |
 | [pokemmo-companion](https://github.com/PokeMMOCompanion/pokemmo-companion) |  | gaft |
@@ -270,19 +276,21 @@
 | [Elder Scrolls 3 Morrowind (OpenMW)](https://github.com/xyzz/openmw-android) |  | bboi34-recomp-decomp |
 | [Simpsons Hit and Run](https://github.com/Carlox33/The-Simpsons-Hit-and-Run-Android) |  | bboi34-recomp-decomp |
 
-## Streaming (2)
+## Streaming (3)
 
 | App | Description | Source |
 |---|---|---|
 | [Artemis](https://github.com/ClassicOldSong/moonlight-android) | Game streaming client (Moonlight fork) | rjny |
 | [Moonlight](https://github.com/moonlight-stream/moonlight-android) | Game streaming client for NVIDIA GameStream and Sunshine | rjny |
+| [Moonlight V+](https://github.com/qiin2333/moonlight-vplus) | Game streaming client (Moonlight fork) | rjny |
 
-## Track Only (4)
+## Track Only (5)
 
 | App | Description | Source |
 |---|---|---|
 | [Adreno-Tools-Drivers](https://github.com/StevenMXZ/Adreno-Tools-Drivers) | Adreno GPU driver packages | rjny |
 | [ES-DE Custom Systems](https://github.com/GlazedBelmont/es-de-android-custom-systems) | Custom system definitions for ES-DE | rjny |
+| [malisx2](https://github.com/bmdhacks/malisx2) | Mali Vulkan drivers for ARMSX2 | rjny |
 | [Mr. Purple Turnip Drivers](https://github.com/MrPurple666/purple-turnip) | Custom Turnip GPU drivers | rjny |
 | [Obtainium Emulation Pack](https://github.com/RJNY/Obtainium-Emulation-Pack) | Curated emulator and handheld app configs | rjny |
 
@@ -294,7 +302,7 @@
 | [Obtainium](https://github.com/ImranR98/Obtainium) |  | joeys-obtainium |
 | [Vita3K+](https://github.com/nckstwrt/Vita3K-Plus) |  | joeys-obtainium |
 
-## Utilities (29)
+## Utilities (31)
 
 | App | Description | Source |
 |---|---|---|
@@ -307,6 +315,7 @@
 | [EmuReady Lite](https://github.com/Producdevity/EmuReadyAppReleases) | Emulation compatibility database | rjny |
 | [ES-DE Android Apps](https://github.com/BinaryQuantumSoul/esde_android_apps) | Android app importer for ES-DE | rjny |
 | [ES-DE Companion](https://github.com/RobZombie9043/es-de-companion) | ES-DE dual-screen companion | rjny |
+| [Game Twin](https://github.com/alpha-minus/game-twin) | Game-aware companion for guides, maps, and checklists | rjny |
 | [Jarngreipr](https://github.com/BrianJr03/Jarngreipr) | Dual-screen Android launcher | rjny |
 | [LocalSend](https://github.com/localsend/localsend) | Cross-platform local network file sharing (AirDrop alternative) | stopthink-dual-screen |
 | [Megingiard](https://github.com/stormpanda/megingiard) | AYN Thor bottom-screen tool belt: screen mirroring, macro pad, virtual keyboard/touchpad, quick menu | stopthink-dual-screen |
@@ -318,6 +327,7 @@
 | [Pixel Guide Android](https://github.com/rexmont/Pixel-Guide-Android) | Pixel art scaling and display guide | rjny |
 | [Pulse](https://github.com/keiretrogaming/pulse) | Performance tuner with frame-rate targeting | rjny |
 | [RAOfflineProxy](https://github.com/misantronic/RAOfflineProxy) | Offline RetroAchievements proxy | rjny |
+| [retroshelf](https://github.com/retroshelf-org/android) | Logs emulator sessions and uploads them to a retroshelf profile | rjny |
 | [ReVanced Manager](https://github.com/ReVanced/revanced-manager) | Patch apps with ReVanced patches on-device | stopthink-dual-screen |
 | [RootlessJamesDSP](https://f-droid.org/packages/me.timschneeberger.rootlessjamesdsp) | System-wide audio effect processor (JamesDSP) without root | stopthink-dual-screen |
 | [Shizuku](https://github.com/RikkaApps/Shizuku) | Lets apps use system APIs with ADB or root privileges | stopthink-dual-screen |
