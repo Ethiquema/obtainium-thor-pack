@@ -1,6 +1,6 @@
 # Catalogue
 
-253 apps, generated automatically. Do not edit.
+255 apps, generated automatically. Do not edit.
 
 ## Sources (priority order)
 
@@ -13,7 +13,7 @@
 | [joeys-obtainium](https://github.com/JoeysRetroHandhelds/joeys-obtainium) | github-release-asset | 3 |
 | extra-repos | repos | 4 |
 | [dual-screen-catalogue](https://github.com/codm2000/Dual-Screen-Games) | link-page | 59 |
-| [gaft](https://andreyvelsk.github.io/GAFT/_payload.json) | link-page | 66 |
+| [gaft](https://andreyvelsk.github.io/GAFT/_payload.json) | link-page | 68 |
 
 ## Companion Apps (13)
 
@@ -120,16 +120,18 @@
 | [Wave Launcher](https://github.com/WaveLauncher/WaveLauncher) | XMB-style frontend for games, media and trophies | rjny |
 | [ZNeko Launcher](https://github.com/zneko-org/zneko-launcher) | Game launcher frontend | rjny |
 
-## GAFT (66)
+## GAFT (68)
 
 | App | Description | Source |
 |---|---|---|
 | [ajhockey88.github.io](https://github.com/ajhockey88/ajhockey88.github.io) | 🌩️ A Twitch viewer built for the AYN Thor's dual screens — stream on top, chat with 7TV emotes on the bottom. | gaft |
+| [AtmaRecomp](https://github.com/GeigeeTech/AtmaRecomp) |  | gaft |
 | [AYN-Thor-Dualscreen-Mods](https://github.com/JoeCorrell/AYN-Thor-Dualscreen-Mods) | Second screen mods for the AYN Thor. A companion app plus the game side mods that feed it. | gaft |
 | [azahar-lnk](https://github.com/EmuLnk/azahar-lnk) | An open-source 3DS emulator project based on Citra. | gaft |
 | [better-dual-screen-assistant](https://github.com/stormpanda/better-dual-screen-assistant) |  | gaft |
 | [Bloodborne-Android](https://github.com/emerytech/Bloodborne-Android) | Bloodborne for Android: GSR2/FSR 3.1 + LSFG, on-screen controller. Tested on Snapdragon 8 Gen 2 and 8 Elite. | gaft |
 | [bluejay](https://github.com/tsutsen/bluejay) | Dual screen media app! | gaft |
+| [BrawlRecompiled-Android](https://github.com/RenaeTheRaven/BrawlRecompiled-Android) | Unofficial Android build of JosiahG's Brawl Recompiled (Super Smash Bros. Brawl, statically recompiled). Bring your own disc: build the APK with the Windows/Linux builder. | gaft |
 | [BuusFury-Thor](https://github.com/erpiopio/BuusFury-Thor) | Android ARM64 port of Dragon Ball Z: Buu's Fury with native dual-screen support for AYN Thor, widescreen gameplay, and a touchscreen companion interface. | gaft |
 | [Cinderbox](https://github.com/Ekyso/Cinderbox) | A native launcher for Desktop Stardew Valley for Android | gaft |
 | [ClusterTune](https://github.com/AurelioB/ClusterTune) | ClusterTune is an Android utility for tuning CPU frequency limits on supported handheld devices. It lets you adjust CPU clusters, save performance profiles, and access quick controls from an Android Quick Settings tile. | gaft |
@@ -156,7 +158,6 @@
 | [OmoriDS](https://github.com/Plus-Cloud/OmoriDS) | OMORI running natively on Android, made for the AYN Thor's two screens: the game on top, a live menu with stats, map, skills and bag on the bottom. Bring your own copy or download it with Steam. Steam sign-in is optional and syncs achievements. Fan-made, not affiliated with OMOCAT. | gaft |
 | [PadPort](https://github.com/mkaflowski/PadPort) | Play RPG Maker games on Android with gamepad support, touch controls, and game-specific dual-screen features. | gaft |
 | [PokeEmeraldThorCompanion](https://github.com/pazukishin/PokeEmeraldThorCompanion) | Small app to show info on the bottom screen while playing Pokémon Emerald. | gaft |
-| [pokemmo-companion](https://github.com/PokeMMOCompanion/pokemmo-companion) |  | gaft |
 | [pokeplatinum-thor](https://github.com/SilasMayes/pokeplatinum-thor) | Pokémon Platinum native port for the Ayn Thor and Android, with a lower-screen Gear companion | gaft |
 | [PPSSPP-Duo](https://github.com/mkaflowski/PPSSPP-Duo) | Dual screen implementation of PPSSPP | gaft |
 | [ppsspp-lnk](https://github.com/EmuLnk/ppsspp-lnk) | A PSP emulator for Android, Windows, Mac and Linux, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues. For discussion use the forums at forums.ppsspp.org. | gaft |
@@ -177,6 +178,7 @@
 | [thor-kknd2](https://github.com/harmssi/thor-kknd2) | KKND2 Krossfire on the AYN Thor: native dual-screen port (OpenRA + OpenKrush), build menu on the second screen. Unofficial, bring your own Steam copy. | gaft |
 | [thor-pipboy](https://github.com/harmssi/thor-pipboy) | Pip-Boy companion for Fallout 4 on the AYN Thor's second screen (F4SE plugin + Android app, bring your own game) | gaft |
 | [thor-ra2](https://github.com/harmssi/thor-ra2) | Red Alert 2 / Yuri's Revenge on the AYN Thor: map on top, touch command deck on the second screen (RA2 Engine fork, bring your own game files) | gaft |
+| [Thor-Raider-1-3](https://github.com/NiceKaleido/Thor-Raider-1-3) |  | gaft |
 | [Thor-SpeedrunSplits](https://github.com/JonJon2005/Thor-SpeedrunSplits) | A speedrun split application designed for dual-screen handhelds such as the AYN Thor and the Retroid Pocket Duo. | gaft |
 | [ThorDirStat](https://github.com/ajhockey88/ThorDirStat) | A WinDirStat equivalent for the AYN Thor. | gaft |
 | [thornote](https://github.com/xade93/thornote) | Lightweight knowledge manager for gaming on AYN Thor | gaft |
@@ -350,6 +352,7 @@
 - github.com/igawa6/eden-duo-companions
 - github.com/khumam/gba-duo-companions
 - github.com/lidor30/pokedaisy
+- github.com/pokemmocompanion/pokemmo-companion
 - github.com/pret/pokeemerald
 - github.com/retro-recomp/n.o.v.a.-hd-reborn
 - github.com/sirtobygirl/chronicle-dual-screen
