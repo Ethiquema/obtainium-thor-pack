@@ -1,6 +1,6 @@
 # Catalogue
 
-255 apps, generated automatically. Do not edit.
+259 apps, generated automatically. Do not edit.
 
 ## Sources (priority order)
 
@@ -13,7 +13,7 @@
 | [joeys-obtainium](https://github.com/JoeysRetroHandhelds/joeys-obtainium) | github-release-asset | 3 |
 | extra-repos | repos | 4 |
 | [dual-screen-catalogue](https://github.com/codm2000/Dual-Screen-Games) | link-page | 59 |
-| [gaft](https://andreyvelsk.github.io/GAFT/_payload.json) | link-page | 68 |
+| [gaft](https://andreyvelsk.github.io/GAFT/_payload.json) | link-page | 72 |
 
 ## Companion Apps (13)
 
@@ -120,7 +120,7 @@
 | [Wave Launcher](https://github.com/WaveLauncher/WaveLauncher) | XMB-style frontend for games, media and trophies | rjny |
 | [ZNeko Launcher](https://github.com/zneko-org/zneko-launcher) | Game launcher frontend | rjny |
 
-## GAFT (68)
+## GAFT (72)
 
 | App | Description | Source |
 |---|---|---|
@@ -154,14 +154,17 @@
 | [Legacy-of-Goku-II-Android](https://github.com/erpiopio/Legacy-of-Goku-II-Android) | Native Android port of Dragon Ball Z: The Legacy of Goku II with widescreen support and dual-screen interface for AYN Thor. | gaft |
 | [melonDS-lnk](https://github.com/EmuLnk/melonDS-lnk) | Android port of melonDS | gaft |
 | [MHP3ThorCompanion](https://github.com/waillio-pers/MHP3ThorCompanion) | Companion app for Monster Hunter Portable 3rd for Android. Designed with Ayn Thor in mind at first, with adaptations for phones at second. | gaft |
+| [Might-and-Magic-7-Duo](https://github.com/yakalmighty/Might-and-Magic-7-Duo) | Might and Magic 7D is an open-source dual-screen Android port for ARM64 handhelds, based on OpenEnroth. | gaft |
 | [MultiShot](https://github.com/mkaflowski/MultiShot) | Android app for screenshots that handles multiple screens, | gaft |
 | [OmoriDS](https://github.com/Plus-Cloud/OmoriDS) | OMORI running natively on Android, made for the AYN Thor's two screens: the game on top, a live menu with stats, map, skills and bag on the bottom. Bring your own copy or download it with Steam. Steam sign-in is optional and syncs achievements. Fan-made, not affiliated with OMOCAT. | gaft |
+| [OpenFF3-Enhanced](https://github.com/ausnick2001/OpenFF3-Enhanced) | An enhanced version of Final Fantasy III (3D remake) on PC, built on the foundations of Zerratar’s OpenFF. Features include FFX style turn-based battles, a full customisable dungeon minimap, upscaled textures, encounter rate modifiers, a more aesthetically pleasing battle menu, easier to read fonts, and more!! | gaft |
 | [PadPort](https://github.com/mkaflowski/PadPort) | Play RPG Maker games on Android with gamepad support, touch controls, and game-specific dual-screen features. | gaft |
 | [PokeEmeraldThorCompanion](https://github.com/pazukishin/PokeEmeraldThorCompanion) | Small app to show info on the bottom screen while playing Pokémon Emerald. | gaft |
 | [pokeplatinum-thor](https://github.com/SilasMayes/pokeplatinum-thor) | Pokémon Platinum native port for the Ayn Thor and Android, with a lower-screen Gear companion | gaft |
 | [PPSSPP-Duo](https://github.com/mkaflowski/PPSSPP-Duo) | Dual screen implementation of PPSSPP | gaft |
 | [ppsspp-lnk](https://github.com/EmuLnk/ppsspp-lnk) | A PSP emulator for Android, Windows, Mac and Linux, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues. For discussion use the forums at forums.ppsspp.org. | gaft |
 | [RE2DS](https://github.com/mesho3d/RE2DS) | A modified Dolphin emulator for Resident Evil 2 USA (GHAE08) on AYN Thor, with a live map and inventory on the second screen. | gaft |
+| [re3-recomp](https://github.com/RetroWave64/re3-recomp) | Static recompilation of PC Resident Evil 3 (GOG) for Android, with a dual-screen tracker. No game data. | gaft |
 | [retro-ds](https://github.com/iosue-iulianus/retro-ds) | Your favourite classics, with the second screen they never had: Super Nintendo and PlayStation games on dual-screen Android handhelds (built for the Retroid Pocket Duo). Not a Nintendo DS emulator. | gaft |
 | [retroarch-lnk](https://github.com/EmuLnk/retroarch-lnk) | Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3. | gaft |
 | [Shipwright-Android-Dual-Screen-Bleeding-Edge](https://github.com/Dizax-git/Shipwright-Android-Dual-Screen-Bleeding-Edge) | Ship of Harkinian for the AYN Thor with a rando tracker on the bottom screen | gaft |
@@ -187,6 +190,7 @@
 | [thortracker](https://github.com/esko997/thortracker) | Controller-first chiptune tracker for Android, Steam Deck and NextUI handhelds. Compose, design instruments and export for classic sound systems. | gaft |
 | [thortranslate](https://github.com/magiobus/thortranslate) | Android app that translates and explains foreign-language game screens using AI vision. Built for dual-screen devices like the Ayn Thor. Supports any language with GPT-4o-mini + offline Japanese dictionary mode. | gaft |
 | [totk-android](https://github.com/AurelioB/totk-android) | Tears of the Kingdom native Android port (TotK Native) | gaft |
+| [TwiceBaked](https://github.com/minic00pers/TwiceBaked) | Run your Steam copy of Brotato natively on Android handhelds, with Workshop mods and dual-screen support. No game files included. | gaft |
 | [WalkThor](https://github.com/nerf-herder-29/WalkThor) | This is an Android app for the bottom screen of the AYN Thor that displays game guides in a clean, sleek fashion. | gaft |
 | [wow-forever-android](https://github.com/jaredgei/wow-forever-android) | Play the World of Warcraft: Forever beta natively on Snapdragon 8 Series / 8 Elite Android devices (AYN Thor, RP6, Odin Portal, Galaxy). Standalone launcher forked from GameNative. | gaft |
 | [zedex](https://github.com/dimitriuz/zedex) | Zedex - a modern ZX Spectrum emulator for Android | gaft |
