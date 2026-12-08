@@ -1,19 +1,19 @@
 # Catalogue
 
-259 apps, generated automatically. Do not edit.
+263 apps, generated automatically. Do not edit.
 
 ## Sources (priority order)
 
 | Source | Type | Apps provided |
 |---|---|---|
-| [rjny](https://github.com/RJNY/Obtainium-Emulation-Pack) | github-release-asset | 79 |
+| [rjny](https://github.com/RJNY/Obtainium-Emulation-Pack) | github-release-asset | 82 |
 | [stopthink-dual-screen](https://github.com/stopthink/Obtainium-Emulation-Pack-Plus) | github-file | 17 |
 | [stopthink-standard](https://github.com/stopthink/Obtainium-Emulation-Pack-Plus) | github-file | 0 |
 | [bboi34-recomp-decomp](https://codeberg.org/BBoi34/Obtainium-Recomp-Decomp/raw/branch/main/README.md) | deeplink-page | 25 |
 | [joeys-obtainium](https://github.com/JoeysRetroHandhelds/joeys-obtainium) | github-release-asset | 3 |
 | extra-repos | repos | 4 |
 | [dual-screen-catalogue](https://github.com/codm2000/Dual-Screen-Games) | link-page | 59 |
-| [gaft](https://andreyvelsk.github.io/GAFT/_payload.json) | link-page | 72 |
+| [gaft](https://andreyvelsk.github.io/GAFT/_payload.json) | link-page | 73 |
 
 ## Companion Apps (13)
 
@@ -65,7 +65,7 @@
 |---|---|---|
 | [Elder Scrolls 3 Morrowind (OpenMW-DS)](https://github.com/Josh-Daniels/OpenMW-DS) |  | bboi34-recomp-decomp |
 
-## Emulator (32)
+## Emulator (35)
 
 | App | Description | Source |
 |---|---|---|
@@ -84,13 +84,16 @@
 | [Flycast](https://github.com/flyinghead/flycast) | Dreamcast, NAOMI, and Atomiswave emulator | rjny |
 | [Gopher64](https://github.com/gopher64/gopher64) | Nintendo 64 emulator | rjny |
 | [Hakux](https://github.com/rfandango/hakuX) | Original Xbox emulator (Adreno fork) | rjny |
+| [Joey64](https://github.com/JoeysRetroHandhelds/Joey64) |  | rjny |
 | [Kirikiroid2-debloated](https://github.com/enaix/Kirikiroid2-debloated) | KiriKiri visual novel engine player (debloated Yuri build) | rjny |
 | [Lemon](https://github.com/Ghael-V/Lemon-Project) | Nintendo Switch emulator for Adreno GPUs | rjny |
 | [MelonDS](https://github.com/rafaelvcaetano/melonDS-android) | Nintendo DS emulator | rjny |
 | [NetherSX2](https://github.com/Trixarian/NetherSX2-patch) | PlayStation 2 emulator (AetherSX2 patch) | rjny |
 | [NetherSX2-Turnip](https://github.com/nckstwrt/NetherSX2-Turnip) | PlayStation 2 emulator (Turnip driver build) | rjny |
+| [Peanuts Native](https://github.com/igawa6/peanuts-native) |  | rjny |
 | [Pico8 Android](https://github.com/Macs75/pico8-android) | PICO-8 fantasy console frontend | rjny |
 | [Play!](https://purei.org/downloads/play/stable/) | PlayStation 2 emulator | rjny |
+| [PokeDaisy](https://pokedaisy.com/releases/latest) | Multi-system emulator with a live Pokémon companion | rjny |
 | [PPSSPP](https://www.ppsspp.org/download/) | PlayStation Portable emulator | rjny |
 | [RetroArch (AArch64)](https://buildbot.libretro.com/stable) | Multi-system emulator (stable builds) | rjny |
 | [RPCSX](https://github.com/RPCSX/rpcsx-ui-android) | PlayStation 4 emulator | rjny |
@@ -110,7 +113,7 @@
 | [Cannoli](https://github.com/CannoliHQ/cannoli) | Retro frontend with built-in cores | rjny |
 | [Cocoon FE](https://github.com/inssekt/CocoonFE) | Emulation frontend for handhelds | rjny |
 | [Console Launcher](https://github.com/likeich/console-launcher) | Console-style launcher and frontend | rjny |
-| [Daijishō](https://github.com/TapiocaFox/Daijishou) | Retro game launcher and organizer | rjny |
+| [Daijishō (Legacy)](https://github.com/TapiocaFox/Daijishou) | Last GitHub APK is 1.5.0 (January 2026). Newer builds are Play-only. Do not install this over a Play copy. | rjny |
 | [iiSU](https://github.com/iisu-network/iiSU) | Visuals-first emulation frontend | rjny |
 | [NeoStation](https://github.com/misobadev/neostation-frontend) | Multi-platform emulation frontend | rjny |
 | [Pegasus](https://github.com/mmatyas/pegasus-frontend) | Cross-platform graphical game launcher | rjny |
@@ -120,7 +123,7 @@
 | [Wave Launcher](https://github.com/WaveLauncher/WaveLauncher) | XMB-style frontend for games, media and trophies | rjny |
 | [ZNeko Launcher](https://github.com/zneko-org/zneko-launcher) | Game launcher frontend | rjny |
 
-## GAFT (72)
+## GAFT (73)
 
 | App | Description | Source |
 |---|---|---|
@@ -143,6 +146,7 @@
 | [drillpod](https://github.com/AliasGprime/drillpod) | Unofficial Android launcher for Motherload (XGen Studios, 2004): play your own copy with gamepad, touch controls and an AYN Thor second-screen dashboard. Ships no game files. | gaft |
 | [DualScreen-Launcher](https://github.com/JoeCorrell/DualScreen-Launcher) | Official DualScreen Launcher APK downloads only. Source is maintained privately. | gaft |
 | [Eden-DS](https://github.com/JoeCorrell/Eden-DS) |  | gaft |
+| [EmergenceNative](https://github.com/Oxide-Shift/EmergenceNative) | Native Android ports of the four Xbox 360 Gears of War campaigns (bring your own discs). | gaft |
 | [ffxii-thor-companion](https://github.com/Cybranfox/ffxii-thor-companion) | Live second-screen companion for FFXII The Zodiac Age on the AYN Thor (GameNative) | gaft |
 | [flycast](https://github.com/ItsRetroPup/flycast) | Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator | gaft |
 | [Gameplay](https://github.com/intercontinentalmassacre/Gameplay) | Play your PC games on Android | gaft |
@@ -157,7 +161,7 @@
 | [Might-and-Magic-7-Duo](https://github.com/yakalmighty/Might-and-Magic-7-Duo) | Might and Magic 7D is an open-source dual-screen Android port for ARM64 handhelds, based on OpenEnroth. | gaft |
 | [MultiShot](https://github.com/mkaflowski/MultiShot) | Android app for screenshots that handles multiple screens, | gaft |
 | [OmoriDS](https://github.com/Plus-Cloud/OmoriDS) | OMORI running natively on Android, made for the AYN Thor's two screens: the game on top, a live menu with stats, map, skills and bag on the bottom. Bring your own copy or download it with Steam. Steam sign-in is optional and syncs achievements. Fan-made, not affiliated with OMOCAT. | gaft |
-| [OpenFF3-Enhanced](https://github.com/ausnick2001/OpenFF3-Enhanced) | An enhanced version of Final Fantasy III (3D remake) on PC, built on the foundations of Zerratar’s OpenFF. Features include FFX style turn-based battles, a full customisable dungeon minimap, upscaled textures, encounter rate modifiers, a more aesthetically pleasing battle menu, easier to read fonts, and more!! | gaft |
+| [OpenFF3-Enhanced](https://github.com/ausnick2001/OpenFF3-Enhanced) | An enhanced version of Final Fantasy III (3D remake) on PC (with experimental Android and Steam Deck/Linux builds) built on the foundations of Zerratar’s OpenFF. Features include FFX style turn-based battles, a full customisable dungeon minimap, upscaled textures, encounter rate modifiers, easier to read fonts, dual screen device support and more! | gaft |
 | [PadPort](https://github.com/mkaflowski/PadPort) | Play RPG Maker games on Android with gamepad support, touch controls, and game-specific dual-screen features. | gaft |
 | [PokeEmeraldThorCompanion](https://github.com/pazukishin/PokeEmeraldThorCompanion) | Small app to show info on the bottom screen while playing Pokémon Emerald. | gaft |
 | [pokeplatinum-thor](https://github.com/SilasMayes/pokeplatinum-thor) | Pokémon Platinum native port for the Ayn Thor and Android, with a lower-screen Gear companion | gaft |
