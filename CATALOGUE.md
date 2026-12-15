@@ -1,6 +1,6 @@
 # Catalogue
 
-270 apps, generated automatically. Do not edit.
+272 apps, generated automatically. Do not edit.
 
 ## Sources (priority order)
 
@@ -13,7 +13,7 @@
 | [joeys-obtainium](https://github.com/JoeysRetroHandhelds/joeys-obtainium) | github-release-asset | 3 |
 | extra-repos | repos | 4 |
 | [dual-screen-catalogue](https://github.com/codm2000/Dual-Screen-Games) | link-page | 71 |
-| [gaft](https://andreyvelsk.github.io/GAFT/_payload.json) | link-page | 68 |
+| [gaft](https://andreyvelsk.github.io/GAFT/_payload.json) | link-page | 70 |
 
 ## Companion Apps (13)
 
@@ -123,7 +123,7 @@
 | [Wave Launcher](https://github.com/WaveLauncher/WaveLauncher) | XMB-style frontend for games, media and trophies | rjny |
 | [ZNeko Launcher](https://github.com/zneko-org/zneko-launcher) | Game launcher frontend | rjny |
 
-## GAFT (68)
+## GAFT (70)
 
 | App | Description | Source |
 |---|---|---|
@@ -133,6 +133,7 @@
 | [better-dual-screen-assistant](https://github.com/stormpanda/better-dual-screen-assistant) |  | gaft |
 | [Bloodborne-Android](https://github.com/emerytech/Bloodborne-Android) | Bloodborne for Android: GSR2/FSR 3.1 + LSFG, on-screen controller. Tested on Snapdragon 8 Gen 2 and 8 Elite. | gaft |
 | [bluejay](https://github.com/tsutsen/bluejay) | Dual screen media app! | gaft |
+| [boxxy](https://github.com/boxxy-emu/boxxy) | Original Xbox Emulator for Android | gaft |
 | [BuusFury-Thor](https://github.com/erpiopio/BuusFury-Thor) | Android ARM64 port of Dragon Ball Z: Buu's Fury with native dual-screen support for AYN Thor, widescreen gameplay, and a touchscreen companion interface. | gaft |
 | [cia3ds-android](https://github.com/Hinoaaaaaf212/cia3ds-android) | On-device decryption of Nintendo 3DS .cia and .3ds files. | gaft |
 | [cia3dsnds-android](https://github.com/SomeComputerGuy/cia3dsnds-android) | CIA/NDS Decryptor: on-device decryption of your own Nintendo 3DS (.cia/.3ds/.cci) and DS/DSi (.nds/.dsi/.srl) dumps for emulators. Fork of cia3ds-android with DS/DSi support. | gaft |
@@ -145,6 +146,7 @@
 | [dolphin-lnk](https://github.com/EmuLnk/dolphin-lnk) | Dolphin is a GameCube / Wii emulator, allowing you to play games for these two platforms on PC with improvements. | gaft |
 | [dragon-ball-z-infinite-world](https://github.com/aynthor-recomps/dragon-ball-z-infinite-world) | Dragon Ball Z: Infinite World and Budokai 4, native on macOS, Windows and the AYN Thor's two screens. A converter makes the game from your own .iso. | gaft |
 | [drillpod](https://github.com/AliasGprime/drillpod) | Unofficial Android launcher for Motherload (XGen Studios, 2004): play your own copy with gamepad, touch controls and an AYN Thor second-screen dashboard. Ships no game files. | gaft |
+| [DSnes](https://github.com/zhelon/DSnes) | Second-screen companion for 16-bit games on dual-screen Android handhelds | gaft |
 | [DualScreen-Launcher](https://github.com/JoeCorrell/DualScreen-Launcher) | Official DualScreen Launcher APK downloads only. Source is maintained privately. | gaft |
 | [Eden-DS](https://github.com/JoeCorrell/Eden-DS) |  | gaft |
 | [EmergenceNative](https://github.com/Oxide-Shift/EmergenceNative) | Native Android ports of the four Xbox 360 Gears of War campaigns (bring your own discs). | gaft |
