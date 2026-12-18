@@ -1,19 +1,19 @@
 # Catalogue
 
-272 apps, generated automatically. Do not edit.
+274 apps, generated automatically. Do not edit.
 
 ## Sources (priority order)
 
 | Source | Type | Apps provided |
 |---|---|---|
-| [rjny](https://github.com/RJNY/Obtainium-Emulation-Pack) | github-release-asset | 82 |
+| [rjny](https://github.com/RJNY/Obtainium-Emulation-Pack) | github-release-asset | 83 |
 | [stopthink-dual-screen](https://github.com/stopthink/Obtainium-Emulation-Pack-Plus) | github-file | 17 |
 | [stopthink-standard](https://github.com/stopthink/Obtainium-Emulation-Pack-Plus) | github-file | 0 |
 | [bboi34-recomp-decomp](https://codeberg.org/BBoi34/Obtainium-Recomp-Decomp/raw/branch/main/README.md) | deeplink-page | 25 |
 | [joeys-obtainium](https://github.com/JoeysRetroHandhelds/joeys-obtainium) | github-release-asset | 3 |
 | extra-repos | repos | 4 |
 | [dual-screen-catalogue](https://github.com/codm2000/Dual-Screen-Games) | link-page | 71 |
-| [gaft](https://andreyvelsk.github.io/GAFT/_payload.json) | link-page | 70 |
+| [gaft](https://andreyvelsk.github.io/GAFT/_payload.json) | link-page | 71 |
 
 ## Companion Apps (13)
 
@@ -74,6 +74,7 @@
 | [ARMSX2](https://github.com/ARMSX2/ARMSX2) | PlayStation 2 emulator | rjny |
 | [ARMSX3](https://github.com/ARMSX2/ARMSX3) | PlayStation 3 emulator (RPCS3 port) | rjny |
 | [Azahar](https://github.com/azahar-emu/azahar) | Nintendo 3DS emulator | rjny |
+| [Azahar RF](https://github.com/rfandango/azahar-rf) | Experimental Nintendo 3DS emulator for Adreno GPUs (Azahar fork) | rjny |
 | [Cemu (DS)](https://github.com/sapphirerhodonite/cemu) | Wii U emulator (dual-screen fork) | rjny |
 | [Citra](https://github.com/weihuoya/citra) | Nintendo 3DS emulator (MMJ fork) | rjny |
 | [Citron Neo](https://git.mythrax-rs.org/Citron-NEO/emulator) | Nintendo Switch emulator | rjny |
@@ -84,46 +85,44 @@
 | [Flycast](https://github.com/flyinghead/flycast) | Dreamcast, NAOMI, and Atomiswave emulator | rjny |
 | [Gopher64](https://github.com/gopher64/gopher64) | Nintendo 64 emulator | rjny |
 | [Hakux](https://github.com/rfandango/hakuX) | Original Xbox emulator (Adreno fork) | rjny |
-| [Joey64](https://github.com/JoeysRetroHandhelds/Joey64) |  | rjny |
+| [Joey64](https://github.com/JoeysRetroHandhelds/Joey64) | Nintendo 64 emulator | rjny |
 | [Kirikiroid2-debloated](https://github.com/enaix/Kirikiroid2-debloated) | KiriKiri visual novel engine player (debloated Yuri build) | rjny |
 | [Lemon](https://github.com/Ghael-V/Lemon-Project) | Nintendo Switch emulator for Adreno GPUs | rjny |
-| [MelonDS](https://github.com/rafaelvcaetano/melonDS-android) | Nintendo DS emulator | rjny |
+| [MelonDS Nightly](https://github.com/rafaelvcaetano/melonDS-android) | Nintendo DS emulator (nightly builds) | rjny |
 | [NetherSX2](https://github.com/Trixarian/NetherSX2-patch) | PlayStation 2 emulator (AetherSX2 patch) | rjny |
 | [NetherSX2-Turnip](https://github.com/nckstwrt/NetherSX2-Turnip) | PlayStation 2 emulator (Turnip driver build) | rjny |
-| [Peanuts Native](https://github.com/igawa6/peanuts-native) |  | rjny |
+| [Peanuts Native](https://github.com/igawa6/peanuts-native) | Runs Nintendo Switch games natively on Android handhelds | rjny |
 | [Pico8 Android](https://github.com/Macs75/pico8-android) | PICO-8 fantasy console frontend | rjny |
 | [Play!](https://purei.org/downloads/play/stable/) | PlayStation 2 emulator | rjny |
-| [PokeDaisy](https://pokedaisy.com/releases/latest) | Multi-system emulator with a live Pokémon companion | rjny |
 | [PPSSPP](https://www.ppsspp.org/download/) | PlayStation Portable emulator | rjny |
 | [RetroArch (AArch64)](https://buildbot.libretro.com/stable) | Multi-system emulator (stable builds) | rjny |
 | [RPCSX](https://github.com/RPCSX/rpcsx-ui-android) | PlayStation 4 emulator | rjny |
 | [ScummVM](https://www.scummvm.org/downloads/) | Classic adventure and RPG interpreter | rjny |
-| [Swiff](https://github.com/NaviVani-dev/Swiff) | Flash game player for Android | rjny |
+| [Swiff](https://github.com/NaviVani-dev/Swiff) | Flash game player | rjny |
 | [Vita3K](https://github.com/Vita3K/Vita3K-builds) | PlayStation Vita emulator | rjny |
 | [WatermelonDS](https://github.com/SapphireRhodonite/WatermelonDS) | Nintendo DS emulator (melonDS fork) | rjny |
 | [X360 Mobile](https://github.com/Ashnar2602/X360-Mobile---OFFICIAL) | Xbox 360 emulator (experimental) | rjny |
 | [Xemu Android](https://github.com/izzy2lost/xemu) | Original Xbox emulator | rjny |
 | [Xendroid](https://github.com/rfandango/XenDroid) | Xbox 360 emulator | rjny |
 
-## Frontend (13)
+## Frontend (12)
 
 | App | Description | Source |
 |---|---|---|
 | [Argosy](https://github.com/rommapp/argosy-launcher) | ROM manager frontend for RomM | rjny |
 | [Cannoli](https://github.com/CannoliHQ/cannoli) | Retro frontend with built-in cores | rjny |
-| [Cocoon FE](https://github.com/inssekt/CocoonFE) | Emulation frontend for handhelds | rjny |
+| [Cocoon FE](https://github.com/KansoMirai/CocoonFE) | Emulation frontend for handhelds | rjny |
 | [Console Launcher](https://github.com/likeich/console-launcher) | Console-style launcher and frontend | rjny |
-| [Daijishō (Legacy)](https://github.com/TapiocaFox/Daijishou) | Last GitHub APK is 1.5.0 (January 2026). Newer builds are Play-only. Do not install this over a Play copy. | rjny |
+| [Daijishō (Legacy)](https://github.com/TapiocaFox/Daijishou) | Emulation frontend. Last GitHub APK is 1.5.0 (January 2026). Newer builds are Play-only. Do not install this over a Play copy. | rjny |
 | [iiSU](https://github.com/iisu-network/iiSU) | Visuals-first emulation frontend | rjny |
 | [NeoStation](https://github.com/misobadev/neostation-frontend) | Multi-platform emulation frontend | rjny |
 | [Pegasus](https://github.com/mmatyas/pegasus-frontend) | Cross-platform graphical game launcher | rjny |
-| [Quiver Launcher](https://github.com/tgeorgiadis/quiver-launcher) |  | rjny |
 | [RetroHrai](https://github.com/retrohrai/Releases) | Retro game launcher | rjny |
-| [SLOT.](https://github.com/Baggio94/slot-for-android) | Handheld launcher with bundled RetroArch cores | rjny |
+| [SLOT.](https://github.com/Baggio94/slot-for-android) | Handheld game launcher | rjny |
 | [Wave Launcher](https://github.com/WaveLauncher/WaveLauncher) | XMB-style frontend for games, media and trophies | rjny |
 | [ZNeko Launcher](https://github.com/zneko-org/zneko-launcher) | Game launcher frontend | rjny |
 
-## GAFT (70)
+## GAFT (71)
 
 | App | Description | Source |
 |---|---|---|
@@ -138,7 +137,6 @@
 | [cia3ds-android](https://github.com/Hinoaaaaaf212/cia3ds-android) | On-device decryption of Nintendo 3DS .cia and .3ds files. | gaft |
 | [cia3dsnds-android](https://github.com/SomeComputerGuy/cia3dsnds-android) | CIA/NDS Decryptor: on-device decryption of your own Nintendo 3DS (.cia/.3ds/.cci) and DS/DSi (.nds/.dsi/.srl) dumps for emulators. Fork of cia3ds-android with DS/DSi support. | gaft |
 | [Cinderbox](https://github.com/Ekyso/Cinderbox) | A native launcher for Desktop Stardew Valley for Android | gaft |
-| [ClusterTune](https://github.com/AurelioB/ClusterTune) | ClusterTune is an Android utility for tuning CPU frequency limits on supported handheld devices. It lets you adjust CPU clusters, save performance profiles, and access quick controls from an Android Quick Settings tile. | gaft |
 | [com.mobilerpgpack.phone](https://github.com/andreyvelsk/com.mobilerpgpack.phone) | Android port of UZDoom, with second screen support | gaft |
 | [command-panel](https://github.com/BrianJr03/command-panel) | Thor Command Panel (TCP): a user-installable replacement for the AYN Thor's stock dual-screen assistant. | gaft |
 | [Delphis](https://github.com/HiramRG/Delphis) | Delphis: automatic controller setup for the Dolphin emulator on dual-screen handhelds like the AYN Thor. | gaft |
@@ -191,7 +189,9 @@
 | [ThorSport](https://github.com/CHINW3/ThorSport) |  | gaft |
 | [thortracker](https://github.com/esko997/thortracker) | Controller-first chiptune tracker for Android, Steam Deck and NextUI handhelds. Compose, design instruments and export for classic sound systems. | gaft |
 | [thortranslate](https://github.com/magiobus/thortranslate) | Android app that translates and explains foreign-language game screens using AI vision. Built for dual-screen devices like the Ayn Thor. Supports any language with GPT-4o-mini + offline Japanese dictionary mode. | gaft |
+| [torchlight-rekindled](https://github.com/GreenSwampDweller/torchlight-rekindled) | Torchlight build for modern portable systems | gaft |
 | [totk-android](https://github.com/AurelioB/totk-android) | Tears of the Kingdom native Android port (TotK Native) | gaft |
+| [Voimathor](https://github.com/azijnwater/Voimathor) | One app for the AYN Thor: power, sleep, stick lights, instant replay and the bottom-screen panel. | gaft |
 | [WalkThor](https://github.com/nerf-herder-29/WalkThor) | This is an Android app for the bottom screen of the AYN Thor that displays game guides in a clean, sleek fashion. | gaft |
 | [wow-forever-android](https://github.com/jaredgei/wow-forever-android) | Play the World of Warcraft: Forever beta natively on Snapdragon 8 Series / 8 Elite Android devices (AYN Thor, RP6, Odin Portal, Galaxy). Standalone launcher forked from GameNative. | gaft |
 | [zedex](https://github.com/dimitriuz/zedex) | Zedex - a modern ZX Spectrum emulator for Android | gaft |
@@ -242,8 +242,8 @@
 | [peanuts-native](https://github.com/elliott-groves/peanuts-native) |  | dual-screen-catalogue |
 | [pokeemerald-dualscreen](https://github.com/Goldoire/pokeemerald-dualscreen) | Pokemon Emerald ported to multiple platforms | dual-screen-catalogue |
 | [pt-pc](https://github.com/StoneColdOS/pt-pc) | Native PC port of P.T. (runs from your own PS4 game files) | dual-screen-catalogue |
-| [re2-recomp](https://github.com/RetroWave64/re2-recomp) | Resident Evil 2 (GOG PC) statically recompiled for the AYN Thor (Android), with a bottom-screen tracker. Bring your own copy of the game. | dual-screen-catalogue |
-| [re3-recomp](https://github.com/RetroWave64/re3-recomp) | Static recompilation of PC Resident Evil 3 (GOG) for Android, with a dual-screen tracker. No game data. | dual-screen-catalogue |
+| [re2-recomp](https://github.com/RetroWave64/re2-recomp) | Resident Evil 2 (GOG PC) recompiled to native code for Android, with a live tracker on the AYN Thor's second screen. Bring your own copy of the game. | dual-screen-catalogue |
+| [re3-recomp](https://github.com/RetroWave64/re3-recomp) | Resident Evil 3 (GOG PC) recompiled to native code for Android, with a live tracker on the AYN Thor's second screen. Bring your own copy of the game. | dual-screen-catalogue |
 | [rerac-Android-APK-and-Ayn-Thor-Dual-Screen-Mod-Beta-](https://github.com/HighDrexler/rerac-Android-APK-and-Ayn-Thor-Dual-Screen-Mod-Beta-) | ReRAC: The Ratchet & Clank Rewrite fork for android/.apk and an built in dual screen (only ayn thor tested) mod | dual-screen-catalogue |
 | [RoadTripAdventure-recomp](https://github.com/silentsudin/RoadTripAdventure-recomp) | A static recompilation of Road Trip (Choro Q HG 2) for macOS and Android, built from your own disc | dual-screen-catalogue |
 | [SA-Companion](https://github.com/Gamersmood/SA-Companion) | A PDA companion app for GTA San Andreas (Android, 32-bit). The game runs on one screen, and the app on the other shows live position, health, money, a real SA map and radar, gang turfs, stats, weapon wheel, car radio control and waypoints you send into the game. Built with Kotlin and Jetpack Compose, powered by a CLEO script and an AML plugin. | dual-screen-catalogue |
@@ -265,6 +265,13 @@
 | [ZeldaWWHDRecomp](https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp) | Zelda Wind Waker HD Recomp | dual-screen-catalogue |
 | [ZomboidDS](https://github.com/Space001000/ZomboidDS) | An Android companion app and dual-screen mod for Project Zomboid on Zomdroid. | dual-screen-catalogue |
 
+## Launchers (2)
+
+| App | Description | Source |
+|---|---|---|
+| [PokeDaisy](https://pokedaisy.com/releases/latest) | Multi-system emulator with a live Pokémon companion | rjny |
+| [Quiver Launcher](https://github.com/QuiverLauncher/quiver-launcher) | Android Recomp/Decomp collection | rjny |
+
 ## Native Ports (5)
 
 | App | Description | Source |
@@ -279,12 +286,12 @@
 
 | App | Description | Source |
 |---|---|---|
-| [Droiddeck](https://github.com/Droid-Deck/DroidDeck) | Steam client with Proton for Android | rjny |
-| [GameHub Lite](https://github.com/Producdevity/gamehub-lite) | Windows game launcher for Android | rjny |
-| [GameNative](https://github.com/utkarshdalal/GameNative) | Native Windows game compatibility layer | rjny |
-| [Starboard](https://github.com/get-starboard/starboard) | PortMaster game runner for Android | rjny |
-| [Winlator](https://github.com/brunodev85/winlator) | Windows app and game emulator for Android | rjny |
+| [Droiddeck](https://github.com/Droid-Deck/DroidDeck) | Steam client with Proton | rjny |
+| [GameHub Lite](https://github.com/Producdevity/gamehub-lite) | Windows game launcher | rjny |
+| [GameNative](https://github.com/utkarshdalal/GameNative) | Native Windows game compatibility layer for your Steam, Epic and GOG games | rjny |
+| [Starboard](https://github.com/get-starboard/starboard) | PortMaster game runner | rjny |
 | [winlator](https://github.com/coffincolors/winlator) | Winlator community mod | rjny |
+| [Winlator](https://github.com/brunodev85/winlator) | Windows app and game emulator | rjny |
 | [Winlator-Ludashi](https://github.com/StevenMXZ/Winlator-Ludashi) | Winlator fork with Ludashi optimizations | rjny |
 
 ## PC Ports (3)
@@ -327,15 +334,15 @@
 |---|---|---|
 | [AdGuard](https://github.com/AdguardTeam/AdguardForAndroid) | System-wide ad and tracker blocker (not on Google Play) | stopthink-dual-screen |
 | [aShell You](https://github.com/DP-Hridayan/aShellYou) | Local ADB shell and command runner (works with Shizuku, root or wireless debugging) | stopthink-dual-screen |
-| [Bifrost](https://github.com/Pollux-MoonBench/Bifrost) | System-level performance tweaks for Android handhelds | rjny |
-| [CHDroid](https://github.com/Ottavio97/CHDroid) | CHD file converter for Android | rjny |
-| [Cluster Tune](https://github.com/AurelioB/cluster-tune) | CPU and GPU frequency tuner for handhelds | rjny |
+| [Bifrost](https://github.com/Pollux-MoonBench/Bifrost) | LED controller for the AYN Thor | rjny |
+| [CHDroid](https://github.com/Ottavio97/CHDroid) | CHD file converter | rjny |
+| [Cluster Tune](https://github.com/AurelioB/ClusterTune) | CPU and GPU frequency tuner for handhelds | rjny |
 | [Emulnk](https://github.com/EmuLnk/emulnk) | Live game dashboard for a second screen | rjny |
 | [EmuReady Lite](https://github.com/Producdevity/EmuReadyAppReleases) | Emulation compatibility database | rjny |
 | [ES-DE Android Apps](https://github.com/BinaryQuantumSoul/esde_android_apps) | Android app importer for ES-DE | rjny |
 | [ES-DE Companion](https://github.com/RobZombie9043/es-de-companion) | ES-DE dual-screen companion | rjny |
 | [Game Twin](https://github.com/alpha-minus/game-twin) | Game-aware companion for guides, maps, and checklists | rjny |
-| [Jarngreipr](https://github.com/BrianJr03/Jarngreipr) | Dual-screen Android launcher | rjny |
+| [Jarngreipr](https://github.com/BrianJr03/Jarngreipr) | Dual-screen launcher | rjny |
 | [LocalSend](https://github.com/localsend/localsend) | Cross-platform local network file sharing (AirDrop alternative) | stopthink-dual-screen |
 | [Megingiard](https://github.com/stormpanda/megingiard) | AYN Thor bottom-screen tool belt: screen mirroring, macro pad, virtual keyboard/touchpad, quick menu | stopthink-dual-screen |
 | [Mimir](https://github.com/ItsRetroPup/Mimir) | On-device ROM library organizer | rjny |
@@ -343,10 +350,10 @@
 | [Morphe Manager](https://github.com/MorpheApp/morphe-manager) | Patch apps with Morphe patches on-device (ReVanced successor project) | stopthink-dual-screen |
 | [Nova Display Calibration](https://github.com/pippopapera/nova-display-calibration) | Display calibration for Retroid Pocket Nova | rjny |
 | [OdinTools](https://github.com/langerhans/OdinTools) | AYN Odin handheld system tweaks | rjny |
-| [Pixel Guide Android](https://github.com/rexmont/Pixel-Guide-Android) | Pixel art scaling and display guide | rjny |
+| [Pixel Guide Android](https://github.com/rexmont/Pixel-Guide-Android) | Game guide reader | rjny |
 | [Pulse](https://github.com/keiretrogaming/pulse) | Performance tuner with frame-rate targeting | rjny |
 | [RAOfflineProxy](https://github.com/misantronic/RAOfflineProxy) | Offline RetroAchievements proxy | rjny |
-| [retroshelf](https://github.com/retroshelf-org/android) | Logs emulator sessions and uploads them to a retroshelf profile | rjny |
+| [retroshelf](https://github.com/retroshelf-org/android) | Emulator play-session tracker | rjny |
 | [ReVanced Manager](https://github.com/ReVanced/revanced-manager) | Patch apps with ReVanced patches on-device | stopthink-dual-screen |
 | [RootlessJamesDSP](https://f-droid.org/packages/me.timschneeberger.rootlessjamesdsp) | System-wide audio effect processor (JamesDSP) without root | stopthink-dual-screen |
 | [Shizuku](https://github.com/RikkaApps/Shizuku) | Lets apps use system APIs with ADB or root privileges | stopthink-dual-screen |
