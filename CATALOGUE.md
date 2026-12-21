@@ -193,7 +193,7 @@
 | [torchlight-rekindled](https://github.com/GreenSwampDweller/torchlight-rekindled) | Torchlight build for modern portable systems | gaft |
 | [totk-android](https://github.com/AurelioB/totk-android) | Tears of the Kingdom native Android port (TotK Native) | gaft |
 | [Voimathor](https://github.com/azijnwater/Voimathor) | Voimathor is one app for the AYN Thor: power, fan, sleep, stick lights, instant replay and the bottom-screen panel. | gaft |
-| [WalkThor](https://github.com/nerf-herder-29/WalkThor) | This is an Android app for the bottom screen of the AYN Thor that displays game guides in a clean, sleek fashion. | gaft |
+| [WalkThor](https://github.com/nerf-herder-29/WalkThor) | A dual-screen home screen and game frontend for the AYN Thor. | gaft |
 | [wow-forever-android](https://github.com/jaredgei/wow-forever-android) | Play the World of Warcraft: Forever beta natively on Snapdragon 8 Series / 8 Elite Android devices (AYN Thor, RP6, Odin Portal, Galaxy). Standalone launcher forked from GameNative. | gaft |
 | [zedex](https://github.com/dimitriuz/zedex) | Zedex - a modern ZX Spectrum emulator for Android | gaft |
 | [ZeldaWWHDRecompAndroid](https://github.com/GreenNaugahyde/ZeldaWWHDRecompAndroid) | TLoZ:TWW HD Recomp | gaft |
@@ -262,7 +262,7 @@
 | [thor-xiv-companion](https://github.com/PhyroPhyro/thor-xiv-companion) | Second-screen FFXIV companion for the AYN Thor: touch hotbar with real cooldowns, live map with in-game POIs, and chat over your LAN. EN/ES/PT-BR. | dual-screen-catalogue |
 | [Tomba2RecompDS](https://github.com/igawa6/Tomba2RecompDS) | Dual Screen Tomba! 2: The Evil Swine Return (USA) Recompiled | dual-screen-catalogue |
 | [TwiceBaked](https://github.com/minic00pers/TwiceBaked) | Run your Steam copy of Brotato natively on Android handhelds, with Workshop mods and dual-screen support. No game files included. | dual-screen-catalogue |
-| [WiiDS](https://github.com/Maddex712/WiiDS) | Wii and GameCube favorites running natively on the AYN Thor, with a DS-style second screen. In development; bring your own discs. | dual-screen-catalogue |
+| [WiiDS](https://github.com/Maddex712/WiiDS) | Play Wii and GameCube games natively on the AYN Thor with live maps, menus and touch controls on the second screen. Requires your own compatible discs. | dual-screen-catalogue |
 | [ZeldaWWHDRecomp](https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp) | Zelda Wind Waker HD Recomp | dual-screen-catalogue |
 | [ZomboidDS](https://github.com/Space001000/ZomboidDS) | An Android companion app and dual-screen mod for Project Zomboid on Zomdroid. | dual-screen-catalogue |
 
