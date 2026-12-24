@@ -1,6 +1,6 @@
 # Catalogue
 
-276 apps, generated automatically. Do not edit.
+278 apps, generated automatically. Do not edit.
 
 ## Sources (priority order)
 
@@ -13,7 +13,7 @@
 | [joeys-obtainium](https://github.com/JoeysRetroHandhelds/joeys-obtainium) | github-release-asset | 3 |
 | extra-repos | repos | 4 |
 | [dual-screen-catalogue](https://github.com/codm2000/Dual-Screen-Games) | link-page | 73 |
-| [gaft](https://andreyvelsk.github.io/GAFT/_payload.json) | link-page | 71 |
+| [gaft](https://andreyvelsk.github.io/GAFT/_payload.json) | link-page | 73 |
 
 ## Companion Apps (13)
 
@@ -122,7 +122,7 @@
 | [Wave Launcher](https://github.com/WaveLauncher/WaveLauncher) | XMB-style frontend for games, media and trophies | rjny |
 | [ZNeko Launcher](https://github.com/zneko-org/zneko-launcher) | Game launcher frontend | rjny |
 
-## GAFT (71)
+## GAFT (73)
 
 | App | Description | Source |
 |---|---|---|
@@ -154,12 +154,14 @@
 | [gba-duo](https://github.com/khumam/gba-duo) | GBADuo is a Game Boy Advance, Game Boy Color and Game Boy player for dual-screen Android handhelds. | gaft |
 | [generals-zero-hour-ayn-thor](https://github.com/ROM-HackZ/generals-zero-hour-ayn-thor) | Thor RTS: a native Android port for playing Generals: Zero Hour on the AYN Thor, with controller support and a two-screen command deck. | gaft |
 | [GZSelaco-android](https://github.com/danillogical/GZSelaco-android) | Unofficial Android and macOS port of Selaco | gaft |
+| [ISAT-android](https://github.com/jvdwijk/ISAT-android) | In Stars and Time on the AYN Thor's two screens: the game on top, a spoiler-safe companion below. | gaft |
 | [Jesty-Thor-Fix](https://github.com/JestyLabs/Jesty-Thor-Fix) | True hardware-level bottom display off, wake repair, and live CPU/display telemetry for the AYN Thor. | gaft |
 | [Legacy-of-Goku-II-Android](https://github.com/erpiopio/Legacy-of-Goku-II-Android) | Native Android port of Dragon Ball Z: The Legacy of Goku II with widescreen support and dual-screen interface for AYN Thor. | gaft |
 | [melonDS-lnk](https://github.com/EmuLnk/melonDS-lnk) | Android port of melonDS | gaft |
 | [MHP3ThorCompanion](https://github.com/waillio-pers/MHP3ThorCompanion) | Companion app for Monster Hunter Portable 3rd for Android. Designed with Ayn Thor in mind at first, with adaptations for phones at second. | gaft |
 | [Might-and-Magic-7-Duo](https://github.com/yakalmighty/Might-and-Magic-7-Duo) | Might and Magic 7D is an open-source dual-screen Android port for ARM64 handhelds, based on OpenEnroth. | gaft |
 | [MultiShot](https://github.com/mkaflowski/MultiShot) | Android app for screenshots that handles multiple screens, | gaft |
+| [Omori-Dual-Space](https://github.com/jvdwijk/Omori-Dual-Space) |  | gaft |
 | [PadPort](https://github.com/mkaflowski/PadPort) | Play RPG Maker games on Android with gamepad support, touch controls, and game-specific dual-screen features. | gaft |
 | [paintsplash](https://github.com/SomeComputerGuy/paintsplash) | Work-in-progress Android port of Paper Mario: Color Splash for dual-screen handhelds (static recompilation). No game files included. | gaft |
 | [PokeEmeraldThorCompanion](https://github.com/pazukishin/PokeEmeraldThorCompanion) | Small app to show info on the bottom screen while playing Pokémon Emerald. | gaft |
@@ -383,4 +385,5 @@
 - github.com/pret/pokeemerald
 - github.com/retro-recomp/n.o.v.a.-hd-reborn
 - github.com/sirtobygirl/chronicle-dual-screen
+- github.com/themoonpeople/chronicletwo
 - github.com/user-attachments/assets
