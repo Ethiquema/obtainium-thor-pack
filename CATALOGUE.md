@@ -1,6 +1,6 @@
 # Catalogue
 
-278 apps, generated automatically. Do not edit.
+280 apps, generated automatically. Do not edit.
 
 ## Sources (priority order)
 
@@ -12,8 +12,8 @@
 | [bboi34-recomp-decomp](https://codeberg.org/BBoi34/Obtainium-Recomp-Decomp/raw/branch/main/README.md) | deeplink-page | 25 |
 | [joeys-obtainium](https://github.com/JoeysRetroHandhelds/joeys-obtainium) | github-release-asset | 3 |
 | extra-repos | repos | 4 |
-| [dual-screen-catalogue](https://github.com/codm2000/Dual-Screen-Games) | link-page | 73 |
-| [gaft](https://andreyvelsk.github.io/GAFT/_payload.json) | link-page | 73 |
+| [dual-screen-catalogue](https://github.com/codm2000/Dual-Screen-Games) | link-page | 74 |
+| [gaft](https://andreyvelsk.github.io/GAFT/_payload.json) | link-page | 74 |
 
 ## Companion Apps (13)
 
@@ -122,7 +122,7 @@
 | [Wave Launcher](https://github.com/WaveLauncher/WaveLauncher) | XMB-style frontend for games, media and trophies | rjny |
 | [ZNeko Launcher](https://github.com/zneko-org/zneko-launcher) | Game launcher frontend | rjny |
 
-## GAFT (73)
+## GAFT (74)
 
 | App | Description | Source |
 |---|---|---|
@@ -161,7 +161,7 @@
 | [MHP3ThorCompanion](https://github.com/waillio-pers/MHP3ThorCompanion) | Companion app for Monster Hunter Portable 3rd for Android. Designed with Ayn Thor in mind at first, with adaptations for phones at second. | gaft |
 | [Might-and-Magic-7-Duo](https://github.com/yakalmighty/Might-and-Magic-7-Duo) | Might and Magic 7D is an open-source dual-screen Android port for ARM64 handhelds, based on OpenEnroth. | gaft |
 | [MultiShot](https://github.com/mkaflowski/MultiShot) | Android app for screenshots that handles multiple screens, | gaft |
-| [Omori-Dual-Space](https://github.com/jvdwijk/Omori-Dual-Space) |  | gaft |
+| [Omori-Dual-Space](https://github.com/jvdwijk/Omori-Dual-Space) | OMORI on the AYN Thor's two screens: the game on top, a spoiler-safe companion below. | gaft |
 | [PadPort](https://github.com/mkaflowski/PadPort) | Play RPG Maker games on Android with gamepad support, touch controls, and game-specific dual-screen features. | gaft |
 | [paintsplash](https://github.com/SomeComputerGuy/paintsplash) | Work-in-progress Android port of Paper Mario: Color Splash for dual-screen handhelds (static recompilation). No game files included. | gaft |
 | [PokeEmeraldThorCompanion](https://github.com/pazukishin/PokeEmeraldThorCompanion) | Small app to show info on the bottom screen while playing Pokémon Emerald. | gaft |
@@ -193,6 +193,7 @@
 | [thortracker](https://github.com/esko997/thortracker) | Controller-first chiptune tracker for Android, Steam Deck and NextUI handhelds. Compose, design instruments and export for classic sound systems. | gaft |
 | [thortranslate](https://github.com/magiobus/thortranslate) | Android app that translates and explains foreign-language game screens using AI vision. Built for dual-screen devices like the Ayn Thor. Supports any language with GPT-4o-mini + offline Japanese dictionary mode. | gaft |
 | [totk-android](https://github.com/AurelioB/totk-android) | Tears of the Kingdom native Android port (TotK Native) | gaft |
+| [twinport-sisyphus](https://github.com/twinportgames/twinport-sisyphus) | PuzzleScript player for gamepad handhelds, with a notebook on the second screen of dual-screen devices | gaft |
 | [Voimathor](https://github.com/azijnwater/Voimathor) | Voimathor is one app for the AYN Thor: power, fan, sleep, stick lights, instant replay and the bottom-screen panel. | gaft |
 | [WalkThor](https://github.com/nerf-herder-29/WalkThor) | A dual-screen home screen and game frontend for the AYN Thor. | gaft |
 | [wow-forever-android](https://github.com/jaredgei/wow-forever-android) | Play the World of Warcraft: Forever beta natively on Snapdragon 8 Series / 8 Elite Android devices (AYN Thor, RP6, Odin Portal, Galaxy). Standalone launcher forked from GameNative. | gaft |
@@ -200,7 +201,7 @@
 | [ZeldaWWHDRecompAndroid](https://github.com/GreenNaugahyde/ZeldaWWHDRecompAndroid) | TLoZ:TWW HD Recomp | gaft |
 | [ZeldaWWHDRecompAndroid---ENHANCED](https://github.com/SSunnKing/ZeldaWWHDRecompAndroid---ENHANCED) | Wind Waker HD recompiled for Android (native ARM + Vulkan, no emulator), enhanced: native widescreen, fixed shadows, pinch-to-zoom camera, phone-made touch controls with in-game icons, 60 fps interpolation and performance work. Bring your own game dump. | gaft |
 
-## Games (64)
+## Games (65)
 
 | App | Description | Source |
 |---|---|---|
@@ -237,6 +238,7 @@
 | [KnightOfLodisRecomp](https://github.com/lucdubois/KnightOfLodisRecomp) | A recomp project for Tactics Ogre: The Knight of Lodis, enhanced with modern features. | dual-screen-catalogue |
 | [LegacyTrilogy-Thor](https://github.com/erpiopio/LegacyTrilogy-Thor) | Dragon Ball Z Legacy Trilogy - Android dual-screen port for AYN Thor Max | dual-screen-catalogue |
 | [LostOdysseyRecomp](https://github.com/freefrank/LostOdysseyRecomp) | Experimental native PC port of Lost Odyssey using static recompilation. No game assets included. | dual-screen-catalogue |
+| [mistria-journal-thor](https://github.com/Mr-Lucid-01/mistria-journal-thor) |  | dual-screen-catalogue |
 | [OmoriDS](https://github.com/Plus-Cloud/OmoriDS) | OMORI running natively on Android, made for the AYN Thor's two screens: the game on top, a live menu with stats, map, skills and bag on the bottom. Bring your own copy or download it with Steam. Steam sign-in is optional and syncs achievements. Fan-made, not affiliated with OMOCAT. | dual-screen-catalogue |
 | [OpenFF3-Enhanced](https://github.com/ausnick2001/OpenFF3-Enhanced) | An enhanced version of Final Fantasy III (3D remake) on PC (with experimental Android and Steam Deck/Linux builds) built on the foundations of Zerratar’s OpenFF. Features include FFX style turn-based battles, a full customisable dungeon minimap, upscaled textures, encounter rate modifiers, easier to read fonts, dual screen device support and more! | dual-screen-catalogue |
 | [OpenFusion-Pocket](https://github.com/rsigristc/OpenFusion-Pocket) | Native Android FusionFall client rebuilt in Unity 2022.3 LTS. Unofficial community preservation project developed with substantial AI assistance. | dual-screen-catalogue |
@@ -380,7 +382,6 @@
 - github.com/igawa6/eden-duo-companions
 - github.com/khumam/gba-duo-companions
 - github.com/lidor30/pokedaisy
-- github.com/mr-lucid-01/mistria-journal-thor
 - github.com/pokemmocompanion/pokemmo-companion
 - github.com/pret/pokeemerald
 - github.com/retro-recomp/n.o.v.a.-hd-reborn
