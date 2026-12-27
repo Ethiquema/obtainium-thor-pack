@@ -1,6 +1,6 @@
 # Catalogue
 
-285 apps, generated automatically. Do not edit.
+289 apps, generated automatically. Do not edit.
 
 ## Sources (priority order)
 
@@ -13,7 +13,7 @@
 | [joeys-obtainium](https://github.com/JoeysRetroHandhelds/joeys-obtainium) | github-release-asset | 3 |
 | extra-repos | repos | 4 |
 | [dual-screen-catalogue](https://github.com/codm2000/Dual-Screen-Games) | link-page | 82 |
-| [gaft](https://andreyvelsk.github.io/GAFT/_payload.json) | link-page | 71 |
+| [gaft](https://andreyvelsk.github.io/GAFT/_payload.json) | link-page | 75 |
 
 ## Companion Apps (13)
 
@@ -122,7 +122,7 @@
 | [Wave Launcher](https://github.com/WaveLauncher/WaveLauncher) | XMB-style frontend for games, media and trophies | rjny |
 | [ZNeko Launcher](https://github.com/zneko-org/zneko-launcher) | Game launcher frontend | rjny |
 
-## GAFT (71)
+## GAFT (75)
 
 | App | Description | Source |
 |---|---|---|
@@ -173,6 +173,7 @@
 | [smz3-universe](https://github.com/doctor-utsugi/smz3-universe) | Dual-screen SMZ3 tracker/generator for the AYN Thor and Nintendo 3DS | gaft |
 | [SquareDS](https://github.com/srBenjamin1/SquareDS) | Unofficial Square fork for dual-screen Android devices, tested on the AYN Thor. YouTube Music / Spotify Premium client featuring a Liquid Glass UI, audio effects, Spotify Connect, listening history, 8 languages, and a Rust core powered by librespot. | gaft |
 | [Strip-Boy](https://github.com/KuriGohan-Kamehameha/Strip-Boy) | Surgical IL patcher that turns Bethesda's Fallout 4 Pip-Boy Android companion app into a one-tap, telemetry-free, loopback-only companion for same-device handheld setups (e.g. AYN Thor + GameNative). | gaft |
+| [sts2-dualscreen](https://github.com/ilhamagustiawan/sts2-dualscreen) | Slay the Spire 2 on two screens. Built for the AYN Thor. | gaft |
 | [thor-aok](https://github.com/harmssi/thor-aok) | Age of Empires II on the AYN Thor: map on top, command deck on the second screen (OpenAoK fork, plays from your own AoE2 HD files) | gaft |
 | [thor-back-button-hero](https://github.com/denissteinhorst/thor-back-button-hero) | Back Button Hero - a customizable back-button utility for the AYN Thor Android handheld. | gaft |
 | [thor-conquer](https://github.com/harmssi/thor-conquer) | C&C Tiberian Dawn + Red Alert native on the AYN Thor – command deck on the second screen (Vanilla Conquer, GPL-3.0) | gaft |
@@ -191,6 +192,9 @@
 | [thortranslate](https://github.com/magiobus/thortranslate) | Android app that translates and explains foreign-language game screens using AI vision. Built for dual-screen devices like the Ayn Thor. Supports any language with GPT-4o-mini + offline Japanese dictionary mode. | gaft |
 | [totk-android](https://github.com/AurelioB/totk-android) | Tears of the Kingdom native Android port (TotK Native) | gaft |
 | [twinport-sisyphus](https://github.com/twinportgames/twinport-sisyphus) | PuzzleScript player for gamepad handhelds, with a notebook on the second screen of dual-screen devices | gaft |
+| [twinport-ufo50](https://github.com/twinportgames/twinport-ufo50) | Plays UFO 50 from your own Steam copy on Android handhelds, with a companion screen on dual-screen devices | gaft |
+| [twinport-voidstranger](https://github.com/twinportgames/twinport-voidstranger) | Plays Void Stranger from your own Steam copy on Android handhelds, with a companion screen on dual-screen devices | gaft |
+| [twinport-zeroranger](https://github.com/twinportgames/twinport-zeroranger) | Plays ZeroRanger from your own Steam copy on Android handhelds, with a companion screen on dual-screen devices | gaft |
 | [Voimathor](https://github.com/azijnwater/Voimathor) | Voimathor is one app for the AYN Thor: power, fan, sleep, stick lights, instant replay and the bottom-screen panel. | gaft |
 | [WalkThor](https://github.com/nerf-herder-29/WalkThor) | A dual-screen home screen and game frontend for the AYN Thor. | gaft |
 | [wow-forever-android](https://github.com/jaredgei/wow-forever-android) | Play the World of Warcraft: Forever beta natively on Snapdragon 8 Series / 8 Elite Android devices (AYN Thor, RP6, Odin Portal, Galaxy). Standalone launcher forked from GameNative. | gaft |
