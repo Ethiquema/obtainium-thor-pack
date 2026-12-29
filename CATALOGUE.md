@@ -1,6 +1,6 @@
 # Catalogue
 
-303 apps, generated automatically. Do not edit.
+306 apps, generated automatically. Do not edit.
 
 ## Sources (priority order)
 
@@ -12,8 +12,8 @@
 | [bboi34-recomp-decomp](https://codeberg.org/BBoi34/Obtainium-Recomp-Decomp/raw/branch/main/README.md) | deeplink-page | 25 |
 | [joeys-obtainium](https://github.com/JoeysRetroHandhelds/joeys-obtainium) | github-release-asset | 3 |
 | extra-repos | repos | 4 |
-| [dual-screen-catalogue](https://github.com/codm2000/Dual-Screen-Games) | link-page | 85 |
-| [gaft](https://andreyvelsk.github.io/GAFT/_payload.json) | link-page | 71 |
+| [dual-screen-catalogue](https://github.com/codm2000/Dual-Screen-Games) | link-page | 86 |
+| [gaft](https://andreyvelsk.github.io/GAFT/_payload.json) | link-page | 73 |
 
 ## Companion Apps (13)
 
@@ -127,7 +127,7 @@
 | [Wave Launcher](https://github.com/WaveLauncher/WaveLauncher) | XMB-style frontend for games, media and trophies | rjny |
 | [ZNeko Launcher](https://github.com/zneko-org/zneko-launcher) | Game launcher frontend | rjny |
 
-## GAFT (71)
+## GAFT (73)
 
 | App | Description | Source |
 |---|---|---|
@@ -152,6 +152,8 @@
 | [DSnes](https://github.com/zhelon/DSnes) | Second-screen companion for 16-bit games on dual-screen Android handhelds | gaft |
 | [DualScreen-Launcher](https://github.com/JoeCorrell/DualScreen-Launcher) | Official DualScreen Launcher APK downloads only. Source is maintained privately. | gaft |
 | [Eden-DS](https://github.com/JoeCorrell/Eden-DS) |  | gaft |
+| [elden-DS](https://github.com/Hargels/elden-DS) | Elden Native is an unofficial Android port of Elden Ring supporting both Nintendo Switch 2 and PlayStation 4 editions. Built on Banana Native and Daedalus, featuring on-device game preparation, custom touch controls, widescreen support and performance optimizations. | gaft |
+| [elden-native](https://github.com/0xm3trix/elden-native) | Elden Native is an unofficial Android port of Elden Ring supporting both Nintendo Switch 2 and PlayStation 4 editions. Built on Banana Native and Daedalus, featuring on-device game preparation, custom touch controls, widescreen support and performance optimizations. | gaft |
 | [EmergenceNative](https://github.com/Oxide-Shift/EmergenceNative) | Native Android ports of the four Xbox 360 Gears of War campaigns (bring your own discs). | gaft |
 | [ffxii-thor-companion](https://github.com/Cybranfox/ffxii-thor-companion) | Live second-screen companion for FFXII The Zodiac Age on the AYN Thor (GameNative) | gaft |
 | [flycast](https://github.com/ItsRetroPup/flycast) | Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator | gaft |
@@ -203,7 +205,7 @@
 | [ZeldaWWHDRecompAndroid](https://github.com/GreenNaugahyde/ZeldaWWHDRecompAndroid) | TLoZ:TWW HD Recomp | gaft |
 | [ZeldaWWHDRecompAndroid---ENHANCED](https://github.com/SSunnKing/ZeldaWWHDRecompAndroid---ENHANCED) | Wind Waker HD recompiled for Android (native ARM + Vulkan, no emulator), enhanced: native widescreen, fixed shadows, pinch-to-zoom camera, phone-made touch controls with in-game icons, 60 fps interpolation and performance work. Bring your own game dump. | gaft |
 
-## Games (76)
+## Games (77)
 
 | App | Description | Source |
 |---|---|---|
@@ -217,6 +219,7 @@
 | [Bloodborne-Android](https://github.com/ducvd89/Bloodborne-Android) | Bloodborne for Android: GSR2/FSR 3.1, Bloodframe frame generation (MAKO-FG or Lossless Scaling LSFG), on-screen controller. Tested on Snapdragon 8 Gen 2 and 8 Elite. | dual-screen-catalogue |
 | [BrawlRecompiled-Android](https://github.com/RenaeTheRaven/BrawlRecompiled-Android) | Unofficial Android build of JosiahG's Brawl Recompiled (Super Smash Bros. Brawl, statically recompiled). Bring your own disc: build the APK with the Windows/Linux builder. | dual-screen-catalogue |
 | [cairn-android](https://github.com/saardude/cairn-android) | Unofficial native Android port of Cairn for the AYN Thor. Needs your own copy of the game. | dual-screen-catalogue |
+| [Chronicle-Dual-Screen](https://github.com/SirTobyGirl/Chronicle-Dual-Screen) | AYN Thor dual-screen mod for Chronicle (Dark Cloud port by TheMoonPeople): a live, touch-driven item page on the lower screen | dual-screen-catalogue |
 | [Chronicle2-Dual-Screen](https://github.com/SirTobyGirl/Chronicle2-Dual-Screen) | AYN Thor dual-screen Android port of ChronicleTwo (fork of TheMoonPeople/ChronicleTwo) | dual-screen-catalogue |
 | [chrono-duo](https://github.com/kalenjohnson/chrono-duo) | An Android app for dual-screen devices like the Ayn Thor, to wrap the Chrono Trigger Android app and create a dual-screen experience | dual-screen-catalogue |
 | [ctr-native-android](https://github.com/igawa6/ctr-native-android) | A Crash Team Racing Decompilation Project - Port on Android - Dual Screen Support | dual-screen-catalogue |
@@ -409,7 +412,6 @@
 - github.com/pokemmocompanion/pokemmo-companion
 - github.com/pret/pokeemerald
 - github.com/retro-recomp/n.o.v.a.-hd-reborn
-- github.com/sirtobygirl/chronicle-dual-screen
 - github.com/thecdjohnson/droiddeck-companions
 - github.com/themoonpeople/chronicletwo
 - github.com/user-attachments/assets
