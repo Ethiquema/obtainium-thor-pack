@@ -1,12 +1,12 @@
 # Catalogue
 
-306 apps, generated automatically. Do not edit.
+307 apps, generated automatically. Do not edit.
 
 ## Sources (priority order)
 
 | Source | Type | Apps provided |
 |---|---|---|
-| [rjny](https://github.com/RJNY/Obtainium-Emulation-Pack) | github-release-asset | 96 |
+| [rjny](https://github.com/RJNY/Obtainium-Emulation-Pack) | github-release-asset | 97 |
 | [stopthink-dual-screen](https://github.com/stopthink/Obtainium-Emulation-Pack-Plus) | github-file | 19 |
 | [stopthink-standard](https://github.com/stopthink/Obtainium-Emulation-Pack-Plus) | github-file | 0 |
 | [bboi34-recomp-decomp](https://codeberg.org/BBoi34/Obtainium-Recomp-Decomp/raw/branch/main/README.md) | deeplink-page | 25 |
@@ -65,7 +65,7 @@
 |---|---|---|
 | [Elder Scrolls 3 Morrowind (OpenMW-DS)](https://github.com/Josh-Daniels/OpenMW-DS) |  | bboi34-recomp-decomp |
 
-## Emulator (40)
+## Emulator (41)
 
 | App | Description | Source |
 |---|---|---|
@@ -102,6 +102,7 @@
 | [RetroArch (AArch64)](https://buildbot.libretro.com/stable) | Multi-system emulator (stable builds) | rjny |
 | [RPCSX](https://github.com/RPCSX/rpcsx-ui-android) | PlayStation 4 emulator | rjny |
 | [ScummVM](https://www.scummvm.org/downloads/) | Classic adventure and RPG interpreter | rjny |
+| [SeedlessDS](https://github.com/SapphireRhodonite/SeedlessDS) | A Nintendo DS emulator app for Android, built for handhelds with physical controls and, above all, for devices | rjny |
 | [Swiff](https://github.com/NaviVani-dev/Swiff) | Flash game player | rjny |
 | [Vita3K](https://github.com/Vita3K/Vita3K-builds) | PlayStation Vita emulator | rjny |
 | [WatermelonDS](https://github.com/SapphireRhodonite/WatermelonDS) | Nintendo DS emulator (melonDS fork) | rjny |
@@ -152,7 +153,7 @@
 | [DSnes](https://github.com/zhelon/DSnes) | Second-screen companion for 16-bit games on dual-screen Android handhelds | gaft |
 | [DualScreen-Launcher](https://github.com/JoeCorrell/DualScreen-Launcher) | Official DualScreen Launcher APK downloads only. Source is maintained privately. | gaft |
 | [Eden-DS](https://github.com/JoeCorrell/Eden-DS) |  | gaft |
-| [elden-DS](https://github.com/Hargels/elden-DS) | Elden Native is an unofficial Android port of Elden Ring supporting both Nintendo Switch 2 and PlayStation 4 editions. Built on Banana Native and Daedalus, featuring on-device game preparation, custom touch controls, widescreen support and performance optimizations. | gaft |
+| [elden-DS](https://github.com/Hargels/elden-DS) | Elden Ring on the AYN Thor with quick slots, a live map, self-ticking checklists and stats on the bottom screen. Unofficial fork of Elden Native. | gaft |
 | [elden-native](https://github.com/0xm3trix/elden-native) | Elden Native is an unofficial Android port of Elden Ring supporting both Nintendo Switch 2 and PlayStation 4 editions. Built on Banana Native and Daedalus, featuring on-device game preparation, custom touch controls, widescreen support and performance optimizations. | gaft |
 | [EmergenceNative](https://github.com/Oxide-Shift/EmergenceNative) | Native Android ports of the four Xbox 360 Gears of War campaigns (bring your own discs). | gaft |
 | [ffxii-thor-companion](https://github.com/Cybranfox/ffxii-thor-companion) | Live second-screen companion for FFXII The Zodiac Age on the AYN Thor (GameNative) | gaft |
@@ -308,7 +309,7 @@
 
 | App | Description | Source |
 |---|---|---|
-| [Droiddeck](https://github.com/Droid-Deck/DroidDeck) | Steam client with Proton | rjny |
+| [Droiddeck](https://gitlab.com/droiddeck/DroidDeck) | Steam client with Proton | rjny |
 | [GameHub Lite](https://github.com/Producdevity/gamehub-lite) | Windows game launcher | rjny |
 | [GameNative](https://github.com/utkarshdalal/GameNative) | Native Windows game compatibility layer for your Steam, Epic and GOG games | rjny |
 | [Gameplay](https://github.com/intercontinentalmassacre/Gameplay) | Windows game launcher with dual-screen support | rjny |
