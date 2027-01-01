@@ -1,6 +1,6 @@
 # Catalogue
 
-310 apps, generated automatically. Do not edit.
+311 apps, generated automatically. Do not edit.
 
 ## Sources (priority order)
 
@@ -12,7 +12,7 @@
 | [bboi34-recomp-decomp](https://codeberg.org/BBoi34/Obtainium-Recomp-Decomp/raw/branch/main/README.md) | deeplink-page | 25 |
 | [joeys-obtainium](https://github.com/JoeysRetroHandhelds/joeys-obtainium) | github-release-asset | 3 |
 | extra-repos | repos | 4 |
-| [dual-screen-catalogue](https://github.com/codm2000/Dual-Screen-Games) | link-page | 86 |
+| [dual-screen-catalogue](https://github.com/codm2000/Dual-Screen-Games) | link-page | 87 |
 | [gaft](https://andreyvelsk.github.io/GAFT/_payload.json) | link-page | 76 |
 
 ## Companion Apps (13)
@@ -209,7 +209,7 @@
 | [ZeldaWWHDRecompAndroid](https://github.com/GreenNaugahyde/ZeldaWWHDRecompAndroid) | TLoZ:TWW HD Recomp | gaft |
 | [ZeldaWWHDRecompAndroid---ENHANCED](https://github.com/SSunnKing/ZeldaWWHDRecompAndroid---ENHANCED) | Wind Waker HD recompiled for Android (native ARM + Vulkan, no emulator), enhanced: native widescreen, fixed shadows, pinch-to-zoom camera, phone-made touch controls with in-game icons, 60 fps interpolation and performance work. Bring your own game dump. | gaft |
 
-## Games (77)
+## Games (78)
 
 | App | Description | Source |
 |---|---|---|
@@ -261,6 +261,7 @@
 | [paintsplash](https://github.com/SomeComputerGuy/paintsplash) | Native port of Paper Mario: Color Splash for Android, Windows, Linux and Mac. No game files included: bring your own copy. | dual-screen-catalogue |
 | [paper-cut](https://github.com/LLCOOLT/paper-cut) | Paper Cut brings a paper adventure to PC and mobile platforms with a variety of fixes and improvements (AI-assisted) | dual-screen-catalogue |
 | [peanuts-native](https://github.com/elliott-groves/peanuts-native) |  | dual-screen-catalogue |
+| [Persona-3-Reload-for-Android-W-Dual-Screen-mod](https://github.com/HighDrexler/Persona-3-Reload-for-Android-W-Dual-Screen-mod) |  | dual-screen-catalogue |
 | [pokeemerald-dualscreen](https://github.com/Goldoire/pokeemerald-dualscreen) | Pokemon Emerald ported to multiple platforms | dual-screen-catalogue |
 | [prime-recomp](https://github.com/linkfromhyrule/prime-recomp) | Metroid Prime Trilogy (Wii, NTSC-U), recompiled on your Android device from your own disc image | dual-screen-catalogue |
 | [pt-pc](https://github.com/StoneColdOS/pt-pc) | Native PC port of P.T. (runs from your own PS4 game files) | dual-screen-catalogue |
@@ -407,7 +408,6 @@
 - github.com/edjones01/fnvds
 - github.com/emulnk/emulnk-repo
 - github.com/fabianzettl/armadalive
-- github.com/highdrexler/persona-3-reload-for-android-w-dual-screen-mod
 - github.com/hung-eggie-do-covergo/stardew-thor-dual-screen
 - github.com/igawa6/eden-duo-companions
 - github.com/khumam/gba-duo-companions
